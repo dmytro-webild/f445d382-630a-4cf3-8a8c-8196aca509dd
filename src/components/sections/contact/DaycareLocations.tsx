@@ -43,6 +43,19 @@ const LOCATIONS: LocationItem[] = [
     hours: "Open Daily: 6:00 AM – 6:00 PM",
     tag: "Ashton / NE Philly",
   },
+  {
+    id: "orthodox",
+    name: "Orthodox Street Center",
+    badge: "Location 3",
+    addressLine1: "1616 Orthodox St",
+    addressLine2: "Philadelphia, PA 19124",
+    fullAddress: "1616 Orthodox St, Philadelphia, PA 19124, United States",
+    zipCode: "PA 19124",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=1616+Orthodox+St,+Philadelphia,+PA+19124",
+    phone: "(215) 609-4499",
+    hours: "Open Daily: 6:00 AM – 6:00 PM",
+    tag: "Orthodox / NE Philly",
+  },
 ];
 
 type DaycareLocationsProps = {
@@ -55,8 +68,8 @@ type DaycareLocationsProps = {
 
 export default function DaycareLocations({
   note = "Our Philly Centers",
-  title = "Two Convenient Locations",
-  description = "We offer two loving, fully-equipped daycare locations in Northeast Philadelphia to serve your family.",
+  title = "Three Convenient Locations",
+  description = "We offer three loving, fully-equipped daycare locations in Northeast Philadelphia to serve your family.",
   ariaLabel = "Daycare Locations Section",
   className = "",
 }: DaycareLocationsProps) {
@@ -71,7 +84,7 @@ export default function DaycareLocations({
         <NudgeHeader note={note} title={title} description={description} />
 
         {/* Locations Grid */}
-        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] grid grid-cols-1 gap-[clamp(1.5rem,3vw,3rem)] md:grid-cols-2">
+        <div className="mt-[clamp(2.5rem,5vw,4.5rem)] grid grid-cols-1 gap-[clamp(1.5rem,3vw,3rem)] md:grid-cols-2 lg:grid-cols-3">
           {LOCATIONS.map((loc, idx) => (
             <motion.article
               key={loc.id}

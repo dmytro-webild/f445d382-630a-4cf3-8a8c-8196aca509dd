@@ -38,6 +38,16 @@ const AVATAR_SLOTS = [
   { place: "right-[4%] bottom-[22%] lg:right-[9%] lg:bottom-auto lg:top-[60%]", drift: ["translate3d(0px,0px,0)", "translate3d(-1.25rem,1rem,0)", "translate3d(-0.25rem,-1.5rem,0)", "translate3d(0px,0px,0)"], duration: 13 },
 ];
 
+const TITLE_COLORS = [
+  "#e01e5a", // Rose / Red
+  "#f59e0b", // Amber / Yellow
+  "#36c5f0", // Cyan / Blue
+  "#10b981", // Emerald / Green
+  "#8b5cf6", // Purple
+  "#f97316", // Orange
+  "#ec4899", // Pink
+];
+
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
 const formatTime = (timeZone?: string) => {
@@ -51,6 +61,32 @@ const formatTime = (timeZone?: string) => {
 const Pointer = ({ tone, flip }: { tone: string; flip: boolean }) => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className={`size-[1.6rem] ${flip ? "-scale-x-100" : ""}`}>
     <path d="M2 2 22 9l-8.5 3.2L10 21z" className={tone} stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+  </svg>
+);
+
+const CrayonSVG = ({ className = "size-7" }: { className?: string }) => (
+  <svg viewBox="0 0 40 40" fill="none" className={className} aria-hidden="true">
+    <path d="M10 30L6 34V37H9L13 33L10 30Z" fill="#e01e5a" />
+    <path d="M10 30L26 14L29 17L13 33L10 30Z" fill="#36c5f0" />
+    <path d="M26 14L30 10L33 13L29 17L26 14Z" fill="#f59e0b" />
+    <path d="M30 10L34 6L37 9L33 13L30 10Z" fill="#10b981" />
+  </svg>
+);
+
+const BuildingBlocksSVG = ({ className = "size-8" }: { className?: string }) => (
+  <svg viewBox="0 0 48 48" fill="none" className={className} aria-hidden="true">
+    <rect x="4" y="24" width="18" height="18" rx="3" fill="#e01e5a" />
+    <text x="13" y="37" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800" fontFamily="sans-serif">A</text>
+    <rect x="26" y="24" width="18" height="18" rx="3" fill="#36c5f0" />
+    <text x="35" y="37" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="800" fontFamily="sans-serif">B</text>
+    <rect x="15" y="5" width="18" height="18" rx="3" fill="#f59e0b" />
+    <text x="24" y="18" textAnchor="middle" fill="#111212" fontSize="12" fontWeight="800" fontFamily="sans-serif">C</text>
+  </svg>
+);
+
+const StarSparkleSVG = ({ className = "size-5", color = "#f59e0b" }: { className?: string; color?: string }) => (
+  <svg viewBox="0 0 24 24" fill={color} className={className} aria-hidden="true">
+    <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
   </svg>
 );
 
@@ -164,18 +200,50 @@ const HeroCanvasName = ({
 
           <div className="relative z-[3] mx-auto flex h-full w-[var(--container)] flex-col items-center justify-center pt-[5.5rem] text-center">
             {note && (
-              <motion.div {...rise(introDelay + 0.1)} className="mb-[clamp(0.75rem,1.5vw,1rem)] flex flex-col items-center">
-                <motion.p
-                  initial={live ? { clipPath: "inset(0 100% 0 0)" } : false}
-                  animate={{ clipPath: "inset(0 0% 0 0)" }}
-                  transition={{ duration: base, ease, delay: introDelay + 0.2 }}
-                  className="font-[family-name:var(--font-script,var(--font-heading))] text-[length:var(--text-h3)] leading-[1.1] -rotate-[3deg]"
-                >
-                  {note}
-                </motion.p>
-                <svg viewBox="0 0 80 10" aria-hidden="true" className="h-[0.6rem] w-[4.5rem]" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round">
-                  <motion.path d="M2 3.5 C 25 2, 55 2, 78 3" initial={live ? { pathLength: 0 } : false} animate={{ pathLength: 1 }} transition={{ duration: base * 0.6, ease, delay: introDelay + 0.5 }} />
-                  <motion.path d="M6 7.5 C 30 6, 52 6.2, 74 7" initial={live ? { pathLength: 0 } : false} animate={{ pathLength: 1 }} transition={{ duration: base * 0.6, ease, delay: introDelay + 0.6 }} />
+              <motion.div {...rise(introDelay + 0.1)} className="mb-[clamp(0.75rem,1.5vw,1rem)] flex flex-col items-center relative">
+                <div className="flex items-center gap-1 sm:gap-2">
+                  <StarSparkleSVG className="size-4 text-amber-500 animate-pulse" color="#f59e0b" />
+                  <motion.p
+                    initial={live ? { clipPath: "inset(0 100% 0 0)" } : false}
+                    animate={{ clipPath: "inset(0 0% 0 0)" }}
+                    transition={{ duration: base, ease, delay: introDelay + 0.2 }}
+                    className="font-[family-name:var(--font-script,var(--font-heading))] text-[length:var(--text-h3)] leading-[1.1] -rotate-[2deg] font-semibold text-foreground"
+                  >
+                    {note}
+                  </motion.p>
+                  <StarSparkleSVG className="size-4 text-purple-500 animate-pulse" color="#8b5cf6" />
+                </div>
+                {/* Rainbow underline SVG */}
+                <svg viewBox="0 0 140 16" aria-hidden="true" className="h-[1.2rem] w-[8rem] sm:w-[11rem] mt-1" fill="none">
+                  <defs>
+                    <linearGradient id="rainbow-underline-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stopColor="#e01e5a" />
+                      <stop offset="20%" stopColor="#f97316" />
+                      <stop offset="40%" stopColor="#f59e0b" />
+                      <stop offset="60%" stopColor="#10b981" />
+                      <stop offset="80%" stopColor="#36c5f0" />
+                      <stop offset="100%" stopColor="#8b5cf6" />
+                    </linearGradient>
+                  </defs>
+                  <motion.path
+                    d="M4 6 C 40 2, 100 2, 136 6"
+                    stroke="url(#rainbow-underline-grad)"
+                    strokeWidth="3.5"
+                    strokeLinecap="round"
+                    initial={live ? { pathLength: 0 } : false}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: base * 0.6, ease, delay: introDelay + 0.5 }}
+                  />
+                  <motion.path
+                    d="M10 12 C 45 9, 95 9.5, 130 12"
+                    stroke="url(#rainbow-underline-grad)"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    opacity="0.8"
+                    initial={live ? { pathLength: 0 } : false}
+                    animate={{ pathLength: 1 }}
+                    transition={{ duration: base * 0.6, ease, delay: introDelay + 0.6 }}
+                  />
                 </svg>
               </motion.div>
             )}
@@ -190,16 +258,43 @@ const HeroCanvasName = ({
                   {item}
                 </motion.p>
               ))}
+
+              {/* Decorative Floating Crayon & Building Blocks */}
+              <motion.div
+                {...pop(introDelay + 0.4, 10)}
+                className="absolute -top-7 -left-10 hidden sm:flex items-center gap-1.5 rounded-full bg-background/95 p-2 shadow-lg border border-border/80 z-10 pointer-events-none"
+              >
+                <CrayonSVG className="size-7 sm:size-8" />
+                <StarSparkleSVG className="size-4" color="#f59e0b" />
+              </motion.div>
+
+              <motion.div
+                {...pop(introDelay + 0.5, -8)}
+                className="absolute -bottom-7 -right-10 hidden sm:flex items-center gap-1.5 rounded-full bg-background/95 p-2 shadow-lg border border-border/80 z-10 pointer-events-none"
+              >
+                <BuildingBlocksSVG className="size-7 sm:size-8" />
+                <StarSparkleSVG className="size-4" color="#36c5f0" />
+              </motion.div>
+
               <NudgeFrame tone="secondary" delay={live ? introDelay : 0} className="px-[clamp(0.6rem,2.4vw,2.25rem)] py-[clamp(0.4rem,1.2vw,1.25rem)]">
                 <div className="overflow-hidden pb-[0.15em] -mb-[0.15em]">
                   <motion.h1
                     initial={live ? { y: "105%" } : false}
                     animate={{ y: "0%" }}
                     transition={{ duration: base, ease, delay: introDelay + 0.3 }}
-                    style={{ fontSize: size }}
-                    className="whitespace-nowrap font-[family-name:var(--font-heading)] uppercase leading-[1]"
+                    style={{ fontSize: size, fontFamily: "'Fredoka', 'Quicksand', system-ui, sans-serif" }}
+                    className="whitespace-nowrap uppercase leading-[1] font-extrabold tracking-wide"
                   >
-                    {title}
+                    {Array.from(title).map((char, idx) => (
+                      <span
+                        key={idx}
+                        style={{
+                          color: char === " " ? "transparent" : TITLE_COLORS[idx % TITLE_COLORS.length],
+                        }}
+                      >
+                        {char === " " ? "\u00A0" : char}
+                      </span>
+                    ))}
                   </motion.h1>
                 </div>
               </NudgeFrame>
@@ -213,7 +308,7 @@ const HeroCanvasName = ({
             )}
 
             {description && (
-              <div className="mt-[clamp(1.5rem,4svh,3rem)] max-w-[34rem] text-balance text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.02em]">
+              <div className="mt-[clamp(1.5rem,4svh,3rem)] max-w-[36rem] text-balance text-[length:var(--text-h3)] leading-[1.15] tracking-[-0.02em]">
                 <p className="sr-only">{description}</p>
                 {words.map((word, i) => {
                   const start = wordStarts[i];

@@ -109,6 +109,10 @@ export default function Layout() {
                   href: "https://www.google.com/maps/search/?api=1&query=8962+Ashton+Rd,+Philadelphia,+PA+19136"
                 },
                 {
+                  text: "Directions: 1616 Orthodox St",
+                  href: "https://www.google.com/maps/search/?api=1&query=1616+Orthodox+St,+Philadelphia,+PA+19124"
+                },
+                {
                   text: "Call (215) 609-4499",
                   href: "tel:2156094499"
                 },

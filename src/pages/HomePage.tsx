@@ -18,21 +18,21 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroCanvasName" data-webild-section-id="HeroCanvasName-1" data-section="hero" data-scene>
         <HeroCanvasName
-          note="Welcome to"
+          note="✨ Welcome to Our Magical World! 🎨"
           title="AMAZING CREATIONS"
           notes={[
-            "2 Locations in NE Philly",
-            "Open daily 6:00 AM – 6:00 PM"
+            "🏫 3 Loving Philly Centers",
+            "⏰ Open Daily 6:00 AM – 6:00 PM"
           ]}
-          status="Now enrolling at Castor Ave & Ashton Rd"
-          description="Magical daycare with two convenient centers in Philadelphia where little minds grow and adventures bloom."
+          status="🌈 Now Enrolling Little Explorers at Castor, Ashton & Orthodox! 🧸"
+          description="Where little dreamers play, learn, and grow every single day! Discover three loving Philly centers filled with fun adventures, creative discoveries, and warm smiles. 🎨✨🚀"
           primaryButton={{
-            text: "Enroll Now",
+            text: "🎉 Enroll Today!",
             href: "#contact"
           }}
           tags={[
-            "Preschool Care",
-            "Philadelphia"
+            "🎨 Creative Early Learning",
+            "📍 Northeast Philly"
           ]}
           avatars={[
             { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795539907729-otbhav9p.jpg?_wi=3", imageAlt: "Cartoon character mascot" },
@@ -186,8 +186,8 @@ export default function HomePage() {
       <div id="locations" data-webild-section="DaycareLocations" data-webild-section-id="DaycareLocations-1" data-section="locations">
         <DaycareLocations
           note="Our Philly Centers"
-          title="Two Convenient Locations"
-          description="Visit our loving centers located at 8114 Castor Ave and 8962 Ashton Rd in Philadelphia, PA."
+          title="Three Convenient Locations"
+          description="Visit our loving centers located at 8114 Castor Ave, 8962 Ashton Rd, and 1616 Orthodox St in Philadelphia, PA."
         />
       </div>
 
@@ -250,7 +250,7 @@ export default function HomePage() {
             },
             {
               title: "Where are your daycare centers located?",
-              description: "We have two locations in Northeast Philadelphia, PA: 8114 Castor Ave (PA 19152) and 8962 Ashton Rd (PA 19136). Both locations feature open daily hours.",
+              description: "We have three locations in Northeast Philadelphia, PA: 8114 Castor Ave (PA 19152), 8962 Ashton Rd (PA 19136), and 1616 Orthodox St (PA 19124). All locations feature open daily hours.",
               reactions: 8
             },
             {
