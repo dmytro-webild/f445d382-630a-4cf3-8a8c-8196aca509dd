@@ -211,7 +211,7 @@ export default function ExploreSpaceGallery({
           <div className="hidden sm:block text-muted-foreground">•</div>
           <div className="flex items-center gap-2">
             <MapPin className="h-4 w-4 sm:h-5 sm:w-5 text-accent" />
-            <span>Castor Ave & Ashton Rd Locations</span>
+            <span>Castor, Ashton & Orthodox Locations</span>
           </div>
           <div className="hidden sm:block text-muted-foreground">•</div>
           <div className="flex items-center gap-2">
