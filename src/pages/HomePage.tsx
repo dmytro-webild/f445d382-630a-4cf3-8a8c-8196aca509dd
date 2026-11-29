@@ -45,7 +45,9 @@ export default function HomePage() {
 
       <div id="services" data-webild-section="ServicesCanvasBoard" data-webild-section-id="ServicesCanvasBoard-1" data-section="services">
         <ServicesCanvasBoard
+          note="Nurturing Young Minds ✨"
           title="Care & Learning"
+          description="A joyful blend of emotional growth, creative discovery, and foundational early learning."
           items={[
             {
               title: "Social Bonds",
@@ -70,33 +72,9 @@ export default function HomePage() {
               ],
               href: "#contact",
               linkText: "Learn more"
-            },
-            {
-              title: "Creative Arts",
-              description: "Fostering bright imagination with music, painting, and drama.",
-              tags: [
-                "Painting & Craft",
-                "Music & Dance",
-                "Role Play",
-                "Sensory Art"
-              ],
-              href: "#contact",
-              linkText: "Learn more"
-            },
-            {
-              title: "Active Play",
-              description: "Encouraging physical motor skills and joyful games every day.",
-              tags: [
-                "Motor Skills",
-                "Outdoor Games",
-                "Building Blocks",
-                "Pretend Play"
-              ],
-              href: "#contact",
-              linkText: "Learn more"
             }
           ]}
-          linkText="Enroll today"
+          linkText="Learn more"
         />
       </div>
 
