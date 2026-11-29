@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { Clock } from "lucide-react";
 import { useCoverNext } from "@/components/kit/sectionNeighbour";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import NudgeFrame from "@/components/kit/NudgeFrame";
@@ -165,13 +166,14 @@ const HeroCanvasName = ({
     <section ref={ref} aria-label={ariaLabel || "Hero section"} data-scene className={`${live ? "relative -mb-[100svh] h-[200svh]" : "relative h-svh"} ${className}`}>
       <div className="sticky top-0 h-svh overflow-hidden">
         <motion.div style={{ scale: stageScale }} className="relative h-full w-full will-change-transform">
-          <motion.p
-            aria-hidden="true"
+          <motion.div
             {...rise(introDelay)}
-            className="absolute inset-x-0 top-[calc(5.5rem+clamp(1rem,3svh,1.5rem))] text-center font-[family-name:var(--font-label)] text-[length:var(--text-small)] uppercase leading-none tabular-nums"
+            className="absolute left-1/2 -translate-x-1/2 top-[3.35rem] z-[45] flex items-center gap-1.5 rounded-full bg-background/90 px-3 py-1 font-mono text-xs sm:text-sm font-semibold tracking-wide text-foreground shadow-sm border border-border/80 backdrop-blur-sm pointer-events-none tabular-nums"
+            aria-label={`Current time: ${time}`}
           >
-            {time || " "}
-          </motion.p>
+            <Clock className="size-3.5 text-accent animate-pulse" aria-hidden="true" />
+            <span>{time || " "}</span>
+          </motion.div>
 
           {avatars.slice(0, 2).map((avatar, i) => (
             <motion.div key={`${avatar.imageSrc}-${i}`} {...pop(introDelay + 0.5 + i * 0.08, 0)} className={`absolute z-[2] ${AVATAR_SLOTS[i].place}`}>
