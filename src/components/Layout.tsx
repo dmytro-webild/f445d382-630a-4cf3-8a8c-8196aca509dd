@@ -26,10 +26,6 @@ export default function Layout() {
               href: "#locations"
             },
             {
-              name: "3D Adventures",
-              href: "#learning-play"
-            },
-            {
               name: "Explore Space",
               href: "#explore-space"
             },
@@ -74,10 +70,6 @@ export default function Layout() {
                 {
                   text: "Our Locations",
                   href: "#locations"
-                },
-                {
-                  text: "3D Cartoon Adventures",
-                  href: "#learning-play"
                 },
                 {
                   text: "Explore Our Space",
