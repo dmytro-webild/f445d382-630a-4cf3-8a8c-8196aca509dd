@@ -1,6 +1,5 @@
 import HeroCanvasName from "@/components/sections/hero/HeroCanvasName";
 import ServicesCanvasBoard from "@/components/sections/features/ServicesCanvasBoard";
-import CartoonLearningWorld from "@/components/sections/learning/CartoonLearningWorld";
 import GalleryFolderStack from "@/components/sections/gallery/GalleryFolderStack";
 import ExploreSpaceGallery from "@/components/sections/gallery/ExploreSpaceGallery";
 import TestimonialCommentCards from "@/components/sections/testimonial/TestimonialCommentCards";
@@ -166,14 +165,6 @@ export default function HomePage() {
           note="Our Philly Centers"
           title="Three Convenient Locations"
           description="Visit our loving centers located at 8114 Castor Ave, 8962 Ashton Rd, and 1616 Orthodox St in Philadelphia, PA."
-        />
-      </div>
-
-      <div id="learning-play" data-webild-section="CartoonLearningWorld" data-webild-section-id="CartoonLearningWorld-1" data-section="learning-play">
-        <CartoonLearningWorld
-          note="3D Cartoon World"
-          title="Learning, Stories & Interactive Games"
-          description="Immerse in magical cartoon stories, 3D character adventures, riddles, and brain teasers across all learning categories."
         />
       </div>
 
