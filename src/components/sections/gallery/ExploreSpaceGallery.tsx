@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "motion/react";
-import { Maximize2, X, ShieldCheck, MapPin } from "lucide-react";
+import { Maximize2, X, ShieldCheck, MapPin, Camera, Eye } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import PopWords from "@/components/animation/PopWords";
@@ -12,7 +12,7 @@ import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type SpaceItem = {
+export type SpaceItem = {
   id: string;
   title: string;
   category: string;
@@ -20,53 +20,59 @@ type SpaceItem = {
   description: string;
   imageSrc: string;
   imageAlt: string;
+  editorialNote?: string;
 };
 
-const SPACE_ITEMS: SpaceItem[] = [
+const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
   {
-    id: "exterior-playyard",
-    title: "Outdoor Playground & Play Yard",
-    category: "Exterior & Play Yard",
-    badge: "Building Exterior",
-    description: "Secure outdoor play area with custom play fort, spiral slide, and crayon fencing.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542410927-o7540ajs.jpg",
-    imageAlt: "Colorful outdoor daycare playground with red spiral slide and crayon painted fence",
+    id: "graduation-ceremony",
+    title: "The Grand Graduation Gala",
+    category: "Editorial Ceremony",
+    badge: "SURREAL EDITION",
+    description: "A cinematic celebration of young graduates adorned in vibrant red & blue gowns and golden diplomas under dramatic spotlighting.",
+    editorialNote: "VOGUE SURREAL // ISSUE 01 • CINEMATIC LIGHTING & ART DIRECTION",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg",
+    imageAlt: "Children at preschool graduation ceremony holding diplomas in caps and gowns",
   },
   {
-    id: "classroom-learning",
-    title: "Bright & Creative Classrooms",
-    category: "Classrooms",
-    badge: "Learning Spaces",
-    description: "Sunlit activity rooms with group tables, play kitchen, and reading nooks.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542410925-ptgqrdyk.jpg",
-    imageAlt: "Bright daycare classroom with bright checkered floor and colorful activity tables",
+    id: "checkered-sanctuary",
+    title: "Checkered Emerald Sanctuary",
+    category: "Classroom Architecture",
+    badge: "HIGH FASHION INTERIOR",
+    description: "An avant-garde play haven boasting golden-green checkered geometry and luminous sunbeams across early learning activity nodes.",
+    editorialNote: "ARCHITECTURAL DIGEST // SURREAL SPACES • AMBIENT SUNBEAMS",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg",
+    imageAlt: "Spacious daycare classroom featuring vibrant yellow and green checkered flooring",
   },
   {
-    id: "creative-activity",
-    title: "Hands-on Craft & Activity Zone",
-    category: "Creative Play Area",
-    badge: "Craft Rooms",
-    description: "Dedicated activity tables stocked for seasonal art projects and group discovery.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542410927-45re7r3l.jpg",
-    imageAlt: "Child activity table filled with colorful craft supplies and art materials",
+    id: "autumn-feast",
+    title: "Wonderland Autumn Banquet",
+    category: "Festive Gastronomy",
+    badge: "EDITORIAL CUISINE",
+    description: "A surreal feast table overflowing with artisanal cupcakes, floating jack-o'-lantern spheres, and dramatic Halloween party lighting.",
+    editorialNote: "LUXURY LIFE // HALLOWEEN EDITION • DRAMATIC CHIAROSCURO",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg",
+    imageAlt: "Lavish Halloween celebration table filled with cupcakes, balloons and festive treats",
   },
   {
-    id: "festive-community",
-    title: "Festive Party & Celebration Space",
-    category: "Gathering Area",
-    badge: "Event Space",
-    description: "Welcoming space for holiday events, birthday celebrations, and snack time.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542410926-7o7allxj.jpg",
-    imageAlt: "Festive daycare party table filled with treats and holiday decorations",
+    id: "cobalt-monolith",
+    title: "Azure Monolith Campus",
+    category: "Architectural Landmark",
+    badge: "LUXURY EXTERIOR",
+    description: "The striking flagship facility standing tall in royal midnight azure with brilliant golden horizon framing and custom walkway geometry.",
+    editorialNote: "MODERN ARCHITECTURE // MONOLITH SERIES • GOLDEN HOUR LIGHT",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg",
+    imageAlt: "Exterior building view of Amazing Creations 3 featuring royal blue facade with yellow trim",
   },
   {
-    id: "reception-entrance",
-    title: "Welcoming Reception & Main Entrance",
-    category: "Interior & Reception",
-    badge: "Main Entrance",
-    description: "Clean, cheerful reception hall welcoming parents and children each day.",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542410928-7brxo8i0.jpg",
-    imageAlt: "Welcoming daycare main entrance and reception hall",
+    id: "surreal-moments",
+    title: "Celestial Play World",
+    category: "Surreal Moments",
+    badge: "EDITORIAL HIGHLIGHT",
+    description: "A captivating portrait of imaginative early learning captured through high-end cinematic lens direction and artistic light focus.",
+    editorialNote: "CINEMATIC VISION // PORTRAIT SERIES • ETHERIAL GLOW",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg",
+    imageAlt: "Cinematic portrait showcasing childhood wonder and creative discovery",
   },
 ];
 
@@ -74,16 +80,18 @@ type ExploreSpaceGalleryProps = {
   note?: string;
   title?: string;
   description?: string;
+  items?: SpaceItem[];
   ariaLabel?: string;
   className?: string;
 };
 
-const TILTS = [4, -3, 5, -4, 3];
+const TILTS = [3, -2, 4, -3, 2];
 
 export default function ExploreSpaceGallery({
-  note = "Our Daycare Facilities",
-  title = "Explore Our Space",
-  description = "Discover a welcoming, inspiring, and creative environment where children learn, play, and grow.",
+  note = "High-End Editorial Showcase",
+  title = "Cinematic Visual Experience",
+  description = "Step inside a surreal editorial world where everyday daycare moments are reimagined through dramatic lighting, artistic perspective, and luxury magazine art direction.",
+  items = DEFAULT_SPACE_ITEMS,
   ariaLabel = "Explore Our Space Photo Gallery",
   className = "",
 }: ExploreSpaceGalleryProps) {
@@ -93,77 +101,115 @@ export default function ExploreSpaceGallery({
   return (
     <section
       aria-label={ariaLabel}
-      className={cn("relative isolate overflow-x-clip py-[var(--section-space)] text-foreground bg-background", className)}
+      className={cn("relative isolate z-10 overflow-x-clip py-[var(--section-space)] text-foreground bg-background", className)}
     >
       <div className="mx-auto flex w-[var(--container)] flex-col items-center">
         {note && (
           <PopWords
             text={note}
             tag="p"
-            className="relative z-10 mb-[0.5em] w-fit max-w-full -rotate-[5deg] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h3)] leading-[0.9] uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0.067em)*3)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+            className="relative z-10 mb-[0.5em] w-fit max-w-full -rotate-[6deg] font-[family-name:var(--font-display,var(--font-heading))] text-[length:var(--text-h3)] leading-[0.9] uppercase text-accent [-webkit-text-stroke:calc(var(--title-stroke,0.067em)*3)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
           />
         )}
+
         <PopWords
           text={title}
           tag="h2"
           size="var(--text-h1)"
           className="w-full text-balance text-center font-[family-name:var(--font-heading)] font-[var(--heading-weight)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] uppercase text-primary [-webkit-text-stroke:var(--title-stroke,0em)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill] [overflow-wrap:break-word]"
         />
+
         {description && (
           <p className="mt-4 max-w-2xl text-center font-[family-name:var(--font-body)] text-[length:var(--text-body-lg)] leading-relaxed text-muted-foreground font-medium">
             {description}
           </p>
         )}
 
-        {/* Sticker Photo Grid */}
-        <div className="mt-[calc(var(--section-space)*0.6)] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[calc(var(--gap)*1.5)] w-full">
-          {SPACE_ITEMS.map((item, idx) => {
+        {/* Editorial Photo Grid */}
+        <div className="mt-[calc(var(--section-space)*0.6)] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[var(--gap)] w-full">
+          {items.map((item, idx) => {
             const tilt = TILTS[idx % TILTS.length];
             return (
               <motion.div
                 key={item.id}
-                initial={reduce ? false : { opacity: 0, scale: 0.8, y: 30 }}
+                initial={reduce ? false : { opacity: 0, scale: 0.9, y: 30 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
                 viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-                transition={{ duration: 0.55, ease: backOut(2.2), delay: idx * 0.08 }}
+                transition={{ duration: 0.6, ease: backOut(2.2), delay: idx * 0.08 }}
               >
                 <NudgeOnLeave rotate={tilt} className="h-full">
-                  <div className="kit-card flex flex-col h-full overflow-hidden p-4">
+                  <div className="kit-card group relative flex flex-col h-full overflow-hidden p-[clamp(1.25rem,2.5vw,1.75rem)] transition-transform duration-300 hover:scale-[1.01]">
+                    
+                    {/* Cinematic Photo Frame */}
                     <div
-                      className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_clamp(2.5px,0.3vw,4px)_var(--title-stroke-color)] cursor-pointer group"
+                      className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] cursor-pointer bg-black"
                       onClick={() => setSelectedPhoto(item)}
                     >
                       <Media
                         src={item.imageSrc}
                         alt={item.imageAlt}
-                        className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                       />
-                      <span className="absolute top-2 left-2 rounded-full bg-card/90 px-3 py-1 font-[family-name:var(--font-heading)] text-[length:var(--text-small)] uppercase text-foreground">
+                      
+                      {/* Film Light Leak Vignette */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-75 group-hover:opacity-50 transition-opacity duration-500 pointer-events-none" />
+
+                      {/* Editorial Badge Overlay */}
+                      <span className="absolute top-3 left-3 inline-flex items-center rounded-full bg-secondary px-3 py-1 font-[family-name:var(--font-heading)] text-[length:var(--text-small)] uppercase text-secondary-foreground shadow-md">
                         {item.badge}
                       </span>
+
+                      {/* View Lens Button */}
                       <button
                         type="button"
                         onClick={(e) => {
                           e.stopPropagation();
                           setSelectedPhoto(item);
                         }}
-                        className="absolute bottom-2 right-2 size-8 rounded-full bg-black/60 flex items-center justify-center text-white"
-                        aria-label={`Enlarge photo ${item.title}`}
+                        className="absolute bottom-3 right-3 size-9 rounded-full bg-primary text-primary-foreground hover:bg-secondary hover:text-secondary-foreground flex items-center justify-center transition-all duration-300 shadow-md hover:scale-110"
+                        aria-label={`Enlarge editorial photo ${item.title}`}
                       >
                         <Maximize2 className="size-4" />
                       </button>
+
+                      {/* Camera Spec Tag */}
+                      <div className="absolute bottom-3 left-3 flex items-center gap-1.5 font-[family-name:var(--font-heading)] text-xs tracking-wider text-white/90 uppercase">
+                        <Camera className="size-3.5 text-secondary" />
+                        <span>35MM • SURREAL</span>
+                      </div>
                     </div>
 
+                    {/* Editorial Text Content */}
                     <div className="mt-4 flex flex-col justify-between grow">
                       <div>
-                        <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[0.95] uppercase text-foreground">
+                        {item.editorialNote && (
+                          <p className="text-xs font-[family-name:var(--font-heading)] tracking-wider text-accent uppercase mb-1 font-semibold">
+                            {item.editorialNote}
+                          </p>
+                        )}
+                        <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[0.95] uppercase text-foreground group-hover:text-accent transition-colors duration-300">
                           {item.title}
                         </h3>
-                        <p className="mt-2 font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-muted-foreground font-medium">
+                        <p className="mt-2 font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-muted-foreground font-medium leading-relaxed">
                           {item.description}
                         </p>
                       </div>
+
+                      <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between">
+                        <span className="text-xs font-[family-name:var(--font-heading)] uppercase text-accent font-bold">
+                          {item.category}
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => setSelectedPhoto(item)}
+                          className="inline-flex items-center gap-1.5 font-[family-name:var(--font-heading)] text-[length:var(--text-small)] uppercase text-primary hover:text-accent transition-colors"
+                        >
+                          <Eye className="size-4" />
+                          <span>View Story</span>
+                        </button>
+                      </div>
                     </div>
+
                   </div>
                 </NudgeOnLeave>
               </motion.div>
@@ -171,21 +217,21 @@ export default function ExploreSpaceGallery({
           })}
         </div>
 
-        {/* Footer Trust Note */}
-        <div className="mt-[calc(var(--section-space)*0.4)] flex flex-wrap items-center justify-center gap-6 rounded-full bg-card px-8 py-3 shadow-[0_0_0_2px_var(--title-stroke-color)] font-[family-name:var(--font-heading)] text-[length:var(--text-body)] uppercase text-foreground">
+        {/* Footer Editorial Stamp */}
+        <div className="kit-card mt-[calc(var(--section-space)*0.5)] flex flex-wrap items-center justify-center gap-6 px-8 py-3.5 font-[family-name:var(--font-heading)] text-[length:var(--text-body)] uppercase text-foreground">
           <div className="flex items-center gap-2">
-            <ShieldCheck className="size-5 text-emerald-500" />
-            <span>Clean & Safe Facilities</span>
+            <ShieldCheck className="size-5 text-accent" />
+            <span>High-Fashion Art Direction</span>
           </div>
-          <span>•</span>
+          <span className="text-accent">•</span>
           <div className="flex items-center gap-2">
             <MapPin className="size-5 text-accent" />
-            <span>Castor, Ashton & Orthodox</span>
+            <span>Castor, Ashton & Orthodox Centers</span>
           </div>
         </div>
       </div>
 
-      {/* Lightbox Modal */}
+      {/* Editorial Lightbox Modal */}
       <AnimatePresence>
         {selectedPhoto && (
           <motion.div
@@ -200,33 +246,38 @@ export default function ExploreSpaceGallery({
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.9, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-h-[90vh] w-full max-w-4xl overflow-hidden rounded-[var(--radius-card)] bg-card p-4 shadow-2xl border-4 border-white flex flex-col"
+              className="kit-card relative max-h-[92vh] w-full max-w-4xl overflow-hidden p-6 shadow-2xl flex flex-col bg-card text-card-foreground border-2 border-border"
             >
               <button
                 type="button"
                 onClick={() => setSelectedPhoto(null)}
-                className="absolute right-4 top-4 z-10 rounded-full bg-black/60 p-2 text-white hover:bg-black/90"
-                aria-label="Close"
+                className="absolute right-4 top-4 z-20 rounded-full bg-primary text-primary-foreground hover:bg-secondary hover:text-secondary-foreground p-2 transition-colors"
+                aria-label="Close modal"
               >
                 <X className="size-5" />
               </button>
 
-              <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-image)] bg-black max-h-[65vh]">
+              <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-[var(--radius-image)] bg-black max-h-[65vh] group">
                 <Media
                   src={selectedPhoto.imageSrc}
                   alt={selectedPhoto.imageAlt}
                   className="size-full object-contain"
                 />
+                <div className="absolute top-4 left-4 rounded-full bg-secondary text-secondary-foreground px-3 py-1 font-[family-name:var(--font-heading)] text-xs font-bold uppercase tracking-wider shadow-md">
+                  {selectedPhoto.badge}
+                </div>
               </div>
 
-              <div className="p-4 space-y-1">
-                <span className="font-[family-name:var(--font-heading)] text-sm uppercase text-accent">
-                  {selectedPhoto.badge}
-                </span>
-                <h3 className="font-[family-name:var(--font-heading)] text-2xl uppercase text-foreground">
+              <div className="mt-4 space-y-2">
+                {selectedPhoto.editorialNote && (
+                  <p className="text-xs font-[family-name:var(--font-heading)] tracking-wider text-accent uppercase font-semibold">
+                    {selectedPhoto.editorialNote}
+                  </p>
+                )}
+                <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] leading-[0.95] uppercase text-foreground">
                   {selectedPhoto.title}
                 </h3>
-                <p className="font-[family-name:var(--font-body)] text-base text-muted-foreground font-medium">
+                <p className="font-[family-name:var(--font-body)] text-[length:var(--text-body)] text-muted-foreground font-medium leading-relaxed">
                   {selectedPhoto.description}
                 </p>
               </div>

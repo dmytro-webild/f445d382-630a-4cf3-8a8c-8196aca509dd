@@ -59,14 +59,19 @@ const FolderStickerCard = ({ item, index, tabLabel, linkText }: { item: Project;
       className="w-full"
     >
       <NudgeOnLeave rotate={tilt} className="w-full">
-        <div className="kit-card flex flex-col md:flex-row overflow-hidden p-[clamp(1.25rem,2.5vw,2rem)] gap-[clamp(1.25rem,2.5vw,2rem)]">
-          {/* Photo Column */}
-          <div className="w-full md:w-1/2 aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_clamp(2.5px,0.3vw,4px)_var(--title-stroke-color)]">
+        <div className="kit-card flex flex-col md:flex-row overflow-hidden p-[clamp(1.25rem,2.5vw,2rem)] gap-[clamp(1.25rem,2.5vw,2rem)] border border-amber-500/20 shadow-[0_15px_40px_rgba(0,0,0,0.08)]">
+          {/* Photo Column with Cinematic Editorial Frame */}
+          <div className="relative w-full md:w-1/2 aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] shadow-[0_10px_30px_rgba(217,119,6,0.2)] bg-black group">
             <Media
               src={item.imageSrc}
               alt={item.imageAlt || item.title}
-              className="size-full object-cover"
+              className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-106"
             />
+            {/* Film Vignette & Light Flare */}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent opacity-75 group-hover:opacity-50 transition-opacity duration-500 pointer-events-none" />
+            <div className="absolute top-3 left-3 rounded-full bg-black/75 backdrop-blur-md px-3 py-1 font-[family-name:var(--font-heading)] text-xs uppercase tracking-wider text-amber-300 border border-amber-400/30">
+              VOGUE SURREAL FEATURE
+            </div>
           </div>
 
           {/* Details Column */}

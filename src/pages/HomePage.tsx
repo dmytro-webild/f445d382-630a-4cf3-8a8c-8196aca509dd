@@ -17,14 +17,14 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroCanvasName" data-webild-section-id="HeroCanvasName-1" data-section="hero" data-scene>
         <HeroCanvasName
-          note="✨ Welcome to Our Magical World! 🎨"
+          note="✨ Surreal Editorial Experience 🎨"
           title="AMAZING CREATIONS"
           notes={[
             "🏫 3 Loving Philly Centers",
             "⏰ Open Daily 6:00 AM – 6:00 PM"
           ]}
-          status="🌈 Now Enrolling Little Explorers at Castor, Ashton & Orthodox! 🧸"
-          description="Where little dreamers play, learn, and grow every single day! Discover three loving Philly centers filled with fun adventures, creative discoveries, and warm smiles. 🎨✨🚀"
+          status="🌈 Enrolling Little Explorers at Castor, Ashton & Orthodox! 🧸"
+          description="Where little dreamers play, learn, and grow every single day! Discover three loving Philly centers filled with fun adventures, creative discoveries, and warm smiles."
           primaryButton={{
             text: "🎉 Enroll Today!",
             href: "#contact"
@@ -34,8 +34,8 @@ export default function HomePage() {
             "📍 Northeast Philly"
           ]}
           avatars={[
-            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795539907729-otbhav9p.jpg?_wi=3", imageAlt: "Cartoon character mascot" },
-            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795539907731-z5szt3fr.jpg?_wi=3", imageAlt: "Cartoon character mascot" }
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg", imageAlt: "Graduation scholar" },
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg", imageAlt: "Autumn celebration" }
           ]}
           timeZone="America/New_York"
           introDelay={1.6}
@@ -79,81 +79,66 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryFolderStack" data-webild-section-id="GalleryFolderStack-1" data-section="gallery" data-scene>
         <GalleryFolderStack
-          note="Magical Movie World"
-          title="Cartoon Stories & Magical Adventures"
-          description="Immerse in timeless animated classic tales, heroic journeys, beloved characters, and fantastical worlds."
-          tabLabel="Movie"
+          note="Surreal Editorial Magazine"
+          title="Cinematic Stories & Architectural Wonders"
+          description="An artistic editorial photoshoot showcasing real moments, dramatic lighting, and high-fashion visual storytelling."
+          tabLabel="Feature"
           linkText="Enroll at Daycare"
-          fileLabel="Movie Card"
+          fileLabel="Editorial Spread"
           items={[
             {
-              title: "Alice in Wonderland",
-              date: "Whimsical Classic",
-              intro: "Step down the rabbit hole into a wondrous world where curiosity unveils endless magic!",
-              description: "Follow brave Alice as she plummets into Wonderland—a realm of singing flowers, upside-down tea parties, and playful mysteries.",
-              story: "When curious young Alice follows the White Rabbit, she plummets into Wonderland. Along her journey, she meets the enigmatic Cheshire Cat, joins an unbirthday celebration with the Mad Hatter, and discovers her inner courage while standing tall against the Queen of Hearts.",
-              characters: ["Alice", "White Rabbit", "Mad Hatter", "Cheshire Cat", "Queen of Hearts"],
-              world: "Wonderland — A vibrant dreamscape of talking flora, labyrinth hedge mazes, floating tea sets, and size-changing magic.",
-              funFact: "The Cheshire Cat can vanish into thin air at any moment, leaving only his glowing, floating smile behind!",
-              tags: ["Wonderland", "Curiosity", "Tea Party", "Fantasy"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795541731666-lgqy24pc.jpg",
-              imageAlt: "Alice surrounded by Wonderland characters including Mad Hatter, Cheshire Cat, and White Rabbit",
+              title: "The Grand Graduation Runway",
+              date: "Editorial Issue 01",
+              intro: "Young scholars stepping into the spotlight in striking red and sapphire ceremonial robes holding golden diplomas.",
+              description: "Preserving recognizable facial expressions and genuine smiles while introducing high-contrast spotlighting and editorial magazine framing.",
+              story: "A milestone celebration of growth, confidence, and early learning achievement captured in high fashion.",
+              tags: ["Graduation Gala", "Editorial Portrait", "Preschool Excellence"],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg",
+              imageAlt: "Preschool graduation ceremony with children in red and blue caps and gowns",
               href: "#contact"
             },
             {
-              title: "Frozen",
-              date: "Winter Wonder",
-              intro: "Journey across shimmering glaciers into an enchanted kingdom bound by sisterly devotion!",
-              description: "Embark on an epic winter adventure with Princess Anna, mountain outdoorsman Kristoff, loyal reindeer Sven, and cheerful snowman Olaf.",
-              story: "When Elsa's icy powers accidentally plunge Arendelle into an eternal winter, her fearless sister Anna journeys into snowy peaks to bring her home. Guided by friendship and Olaf's warm hugs, they discover that true love dissolves even the frostiest magic.",
-              characters: ["Elsa the Snow Queen", "Princess Anna", "Olaf", "Kristoff", "Sven"],
-              world: "Arendelle & The Enchanted Forest — A glittering realm of towering ice castles, crystal glaciers, and elemental spirits.",
-              funFact: "Olaf was brought to life by Elsa's childhood magic and loves warm hugs more than anything in the world!",
-              tags: ["Arendelle", "Sisterhood", "Warm Hugs", "Ice Magic"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795541731667-bqu497br.jpg",
-              imageAlt: "Elsa, Anna, Kristoff, Sven, and Olaf in a magical autumn frozen landscape",
+              title: "The Emerald Checkered Sanctuary",
+              date: "Architectural Series",
+              intro: "An expansive early learning sanctuary bathed in geometric yellow-green light grid and sunlit play zones.",
+              description: "Transforming interior classroom dimensions into a surreal architectural design feature with dramatic ambient sunbeams.",
+              story: "A spacious play floor designed for boundless movement, discovery, and social development.",
+              tags: ["Classroom Geometry", "Sunlit Haven", "Philly Campus"],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg",
+              imageAlt: "Daycare classroom with vibrant yellow and green checkered floor",
               href: "#contact"
             },
             {
-              title: "Zootopia",
-              date: "Urban Adventure",
-              intro: "Welcome to a thriving animal metropolis where anyone can be anything!",
-              description: "Hop into Zootopia alongside optimistic Officer Judy Hopps and quick-witted fox Nick Wilde as they solve a citywide mystery.",
-              story: "Determined bunny Judy Hopps becomes Zootopia’s first rabbit police officer. Teaming up with clever fox Nick Wilde, they race across climate-controlled biomes to solve a high-stakes case, proving that trust and teamwork overcome all odds.",
-              characters: ["Judy Hopps", "Nick Wilde", "Chief Bogo", "Flash the Sloth", "Bellwether"],
-              world: "Zootopia Metropolis — A modern animal city featuring climate zones like Sahara Square, Rainforest District, and Tundratown.",
-              funFact: "Flash the Sloth works at the DMV (Department of Mammal Vehicles) and takes full minutes just to stamp one document!",
-              tags: ["Metropolis", "Teamwork", "Determination", "Animal World"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795541731667-weehecsd.jpg",
-              imageAlt: "Judy Hopps taking a selfie with Nick Wilde and Zootopia citizens",
+              title: "Wonderland Autumn Banquet",
+              date: "Festive Gastronomy",
+              intro: "A surreal banquet table adorned with artisanal cupcakes, floating celebratory spheres, and dramatic party chiaroscuro.",
+              description: "A high-fashion culinary presentation capturing the joy and vibrant colors of seasonal festivities.",
+              story: "Unforgettable festive gatherings filled with laughter, treats, and community warmth.",
+              tags: ["Autumn Feast", "Cupcake Gala", "Celebration"],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg",
+              imageAlt: "Halloween party table with cupcakes and festive balloon decorations",
               href: "#contact"
             },
             {
-              title: "Hercules",
-              date: "Mythic Heroism",
-              intro: "Soar to legendary heights with a hero of mythic strength and a heart of gold!",
-              description: "Follow young Hercules as he trains with Phil the Satyr and rides winged horse Pegasus to prove himself worthy of Mount Olympus.",
-              story: "Born with godlike strength, Hercules sets out on a quest to become a true hero. Guided by his witty trainer Phil and soaring on Pegasus, he battles mythical beasts and thwarts Hades' schemes, learning that true heroism comes from the heart.",
-              characters: ["Hercules", "Pegasus", "Phil the Satyr", "Megara", "Hades"],
-              world: "Ancient Greece & Mount Olympus — A sunlit realm of golden palaces above the clouds, marble temples, and soaring skies.",
-              funFact: "Hercules' ultimate victory came not from physical muscle, but from risking everything to protect those he loved!",
-              tags: ["Mount Olympus", "Hero Quest", "Pegasus", "Courage"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795541731668-ioxy3j8u.jpg",
-              imageAlt: "Hercules proudly posing with Mount Olympus in the background",
+              title: "The Cobalt Monolith Campus",
+              date: "Exterior Landmark",
+              intro: "Standing proud in royal midnight azure with brilliant golden lines, welcoming families to Orthodox Street.",
+              description: "An iconic architectural presentation framing the center as a modern, high-end educational landmark.",
+              story: "Safe, welcoming, and modern facilities across three Philadelphia locations.",
+              tags: ["Philly Landmark", "Azure Facade", "Amazing Creations 3"],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg",
+              imageAlt: "Amazing Creations 3 royal blue building exterior with yellow trim",
               href: "#contact"
             },
             {
-              title: "Moana",
-              date: "Ocean Voyage",
-              intro: "Set sail across the turquoise ocean on an inspiring voyage to save an island paradise!",
-              description: "Embark on an epic sea voyage with brave Moana and demigod Maui as they restore the heart of Te Fiti.",
-              story: "Chosen by the living ocean, adventurous teenager Moana sets sail from her island home of Motunui to save her people. Joining forces with shapeshifting demigod Maui, they cross tempestuous seas and restore harmony to nature.",
-              characters: ["Moana", "Maui", "Heihei the Rooster", "Pua the Pig", "Te Fiti"],
-              world: "Motunui & Pacific Ocean — A tropical wonderland of crystal turquoise waters, bioluminescent reefs, and living ocean waves.",
-              funFact: "The ocean itself acts as a gentle, living character, waving to Moana and guiding her wayfaring journey!",
-              tags: ["Wayfinding", "Ocean Magic", "Motunui", "Courage"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1795542254866-bkbh0mjt.jpg",
-              imageAlt: "Moana and demigod Maui with Heihei and Pua on the beach with parting ocean waves",
+              title: "Celestial Play Discovery",
+              date: "Surreal Moments",
+              intro: "Capturing childhood curiosity through surreal editorial lens direction and luminous highlight accents.",
+              description: "A celebration of imagination, warmth, and lifelong learning through artistic editorial perspective.",
+              story: "Nurturing early dreamers in a safe, inspiring, and loving environment.",
+              tags: ["Creative Discovery", "Cinematic Lens", "Pure Wonder"],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg",
+              imageAlt: "Childhood wonder and creative discovery",
               href: "#contact"
             }
           ]}
