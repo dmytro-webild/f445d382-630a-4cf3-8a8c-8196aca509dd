@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Modak&family=Mouse+Memoirs&family=Bebas+Neue&family=Fredoka:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Modak&family=Mouse+Memoirs&family=Bebas+Neue&family=Fredoka:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Inter+Tight:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #ff5400;
-  --primary-cta-text: #ffffff;
-  --secondary-cta: #00bbf9;
-  --secondary-cta-text: #ffffff;
-  --background-accent: #9b5de5;
+  --primary-cta: #fbefff;
+  --primary-cta-text: #1a0f24;
+  --secondary-cta: #ffd14d;
+  --secondary-cta-text: #1a0f24;
+  --background-accent: #ff5fa2;
 
-  --background: #f0fdf4;
-  --foreground: #1e293b;
-  --card: #ffffff;
+  --background: #1a0f24;
+  --foreground: #fbefff;
+  --card: #281a36;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,28 +25,28 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #e0f2fe;
-  --muted-foreground: #475569;
+  --muted: #34204a;
+  --muted-foreground: #b9a6c9;
   --accent: var(--background-accent);
-  --accent-foreground: #ffffff;
-  --deep: #0f172a;
-  --deep-foreground: #f8fafc;
-  --destructive: #ef4444;
-  --destructive-foreground: #ffffff;
-  --border: #fde047;
-  --input: #cbd5e1;
+  --accent-foreground: #1a0f24;
+  --deep: #0d0614;
+  --deep-foreground: #fbefff;
+  --destructive: #e5484d;
+  --destructive-foreground: #161616;
+  --border: #3a2850;
+  --input: #5a4670;
   --ring: var(--primary-cta);
-  --tint-1: #ffd166;
-  --tint-2: #06d6a0;
-  --tint-3: #118ab2;
+  --tint-1: #5ef0c4;
+  --tint-2: #34204a;
+  --tint-3: #7fd0ff;
 
-  --font-heading: "Mouse Memoirs", "Fredoka", sans-serif;
-  --font-body: "Mouse Memoirs", "Quicksand", sans-serif;
+  --font-heading: "Silkscreen", "Fredoka", sans-serif;
+  --font-body: "Inter Tight", "Quicksand", sans-serif;
   --font-display: "Modak", "Mouse Memoirs", sans-serif;
   --font-label: "Mouse Memoirs", "Fredoka", sans-serif;
   --font-script: "Mouse Memoirs", "Fredoka", sans-serif;
 
-  --heading-weight: 400;
+  --heading-weight: 700;
   --heading-tracking: 0.015em;
   --heading-leading: 0.86;
   --title-stroke: 0.067em;
@@ -240,16 +240,16 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #0f172a;
+  --card: #281a36;
   --card-foreground: var(--deep-foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #1e293b;
-  --muted-foreground: #94a3b8;
-  --border: #334155;
-  --input: #475569;
+  --muted: #34204a;
+  --muted-foreground: #b9a6c9;
+  --border: #3a2850;
+  --input: #5a4670;
   --ring: var(--primary-cta);
   background-color: var(--background);
   color: var(--foreground);
