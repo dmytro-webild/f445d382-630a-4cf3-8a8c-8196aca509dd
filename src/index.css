@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #1f1420;
-  --primary-cta-text: #fff8fb;
-  --secondary-cta: #ffb3d1;
-  --secondary-cta-text: #1f1420;
-  --background-accent: #1f5fe0;
+  --primary-cta: #142012;
+  --primary-cta-text: #f7fbf2;
+  --secondary-cta: #b6e388;
+  --secondary-cta-text: #142012;
+  --background-accent: #7c3aed;
 
-  --background: #fff8fb;
-  --foreground: #1f1420;
-  --card: #f8ecf2;
+  --background: #f7fbf2;
+  --foreground: #142012;
+  --card: #e9f2df;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,20 +25,20 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ffe0ec;
-  --muted-foreground: #64546a;
+  --muted: #dcefc8;
+  --muted-foreground: #4f5a4a;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #1f1420;
-  --deep-foreground: #fff8fb;
+  --deep: #142012;
+  --deep-foreground: #f7fbf2;
   --destructive: #e5484d;
   --destructive-foreground: #161616;
-  --border: #efdde6;
-  --input: #d4bfca;
+  --border: #dfe8d4;
+  --input: #c0ccb2;
   --ring: var(--primary-cta);
-  --tint-1: #ffe066;
-  --tint-2: #ffe0ec;
-  --tint-3: #8fe3c8;
+  --tint-1: #ffb3d1;
+  --tint-2: #dcefc8;
+  --tint-3: #ffe14d;
 
   --font-heading: "Lilita One", "Fredoka", sans-serif;
   --font-body: "Figtree", "Quicksand", sans-serif;
@@ -240,16 +240,16 @@
 [data-tone="deep"] {
   --background: var(--deep);
   --foreground: var(--deep-foreground);
-  --card: #f8ecf2;
+  --card: #e9f2df;
   --card-foreground: var(--deep-foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ffe0ec;
-  --muted-foreground: #64546a;
-  --border: #efdde6;
-  --input: #d4bfca;
+  --muted: #dcefc8;
+  --muted-foreground: #4f5a4a;
+  --border: #dfe8d4;
+  --input: #c0ccb2;
   --ring: var(--primary-cta);
   background-color: var(--background);
   color: var(--foreground);
