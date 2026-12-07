@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Modak&family=Mouse+Memoirs&family=Bebas+Neue&family=Fredoka:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Inter+Tight:wght@400;500;600;700&family=Lilita+One&family=Figtree:wght@400;500;600;700&family=Pixelify+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Inter+Tight:ital,wght@0,400..700;1,400..700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -40,27 +40,27 @@
   --tint-2: #f5dda1;
   --tint-3: #2fbc81;
 
-  --font-heading: "Pixelify Sans", "Fredoka", sans-serif;
-  --font-body: "Inter Tight", "Quicksand", sans-serif;
-  --font-display: "Modak", "Mouse Memoirs", sans-serif;
-  --font-label: "Mouse Memoirs", "Fredoka", sans-serif;
-  --font-script: "Mouse Memoirs", "Fredoka", sans-serif;
+  --font-heading: "Fredoka", "Quicksand", sans-serif;
+  --font-body: "Quicksand", "Inter Tight", sans-serif;
+  --font-display: "Fredoka", "Quicksand", sans-serif;
+  --font-label: "Quicksand", "Fredoka", sans-serif;
+  --font-script: "Fredoka", "Quicksand", sans-serif;
 
-  --heading-weight: 700;
-  --heading-tracking: 0.015em;
-  --heading-leading: 0.86;
-  --title-stroke: 0.067em;
-  --title-stroke-color: #ffffff;
+  --heading-weight: 600;
+  --heading-tracking: -0.01em;
+  --heading-leading: 1.15;
+  --title-stroke: 0em;
+  --title-stroke-color: transparent;
 
-  --text-display: clamp(6.3rem, 16vw, 14.4rem);
-  --text-h1: clamp(4.5rem, 12vw, 10.5rem);
-  --text-h2: clamp(2.8rem, 7vw, 6.5rem);
-  --text-h3: clamp(1.5rem, 2.8vw, 2.52rem);
-  --text-body-lg: clamp(1.22rem, 1.8vw, 1.62rem);
-  --text-body: clamp(1.125rem, 1.4vw, 1.26rem);
-  --text-small: clamp(0.875rem, 1.05vw, 0.945rem);
-  --text-label: clamp(0.8rem, 0.9vw, 0.81rem);
-  --label-tracking: 0.025em;
+  --text-display: clamp(2.75rem, 5vw, 4.25rem);
+  --text-h1: clamp(2.2rem, 3.8vw, 3.25rem);
+  --text-h2: clamp(1.6rem, 2.7vw, 2.25rem);
+  --text-h3: clamp(1.15rem, 1.8vw, 1.5rem);
+  --text-body-lg: clamp(1.05rem, 1.3vw, 1.2rem);
+  --text-body: clamp(0.95rem, 1.1vw, 1.05rem);
+  --text-small: clamp(0.825rem, 0.9vw, 0.9rem);
+  --text-label: clamp(0.75rem, 0.8vw, 0.825rem);
+  --label-tracking: 0.015em;
   --label-case: uppercase;
 
   --gutter: clamp(1rem, 3.5vw, 3.6rem);
@@ -133,7 +133,7 @@
     font-family: var(--font-body);
     font-weight: 400;
     font-size: var(--text-body);
-    line-height: 1.1;
+    line-height: 1.5;
     min-height: 100vh;
   }
 
@@ -154,13 +154,13 @@
     align-items: center;
     justify-content: center;
     gap: 0.4em;
-    min-height: clamp(3.25rem, 5.7vw, 5.125rem);
-    padding: 0.2em clamp(1.5rem, 4vw, 3.6rem) 0.1em;
-    font-family: var(--font-body);
-    font-size: var(--text-body-lg);
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: 0.025em;
+    min-height: clamp(2.75rem, 4.2vw, 3.75rem);
+    padding: 0.3em clamp(1.25rem, 3vw, 2.25rem);
+    font-family: var(--font-heading);
+    font-size: var(--text-body);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.01em;
     text-transform: uppercase;
     white-space: nowrap;
     cursor: pointer;
