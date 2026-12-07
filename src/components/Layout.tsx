@@ -26,6 +26,10 @@ export default function Layout() {
               href: "#locations"
             },
             {
+              name: "Daily Adventures",
+              href: "#adventures"
+            },
+            {
               name: "Reviews",
               href: "#testimonial"
             },
