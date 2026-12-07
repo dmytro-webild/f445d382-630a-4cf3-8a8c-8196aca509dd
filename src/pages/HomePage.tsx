@@ -1,4 +1,5 @@
 import HeroCanvasName from "@/components/sections/hero/HeroCanvasName";
+import WhoWeAreSection from "@/components/sections/about/WhoWeAreSection";
 import ServicesCanvasBoard from "@/components/sections/features/ServicesCanvasBoard";
 import GalleryFolderStack from "@/components/sections/gallery/GalleryFolderStack";
 import TestimonialCommentCards from "@/components/sections/testimonial/TestimonialCommentCards";
@@ -44,6 +45,19 @@ export default function HomePage() {
           ]}
           timeZone="America/New_York"
           introDelay={1.6}
+        />
+      </div>
+
+      <div id="about" data-webild-section="WhoWeAreSection" data-webild-section-id="WhoWeAreSection-1" data-section="about">
+        <WhoWeAreSection
+          note="WHO WE ARE — AMAZING CREATIONS"
+          title="Discover Amazing Creations"
+          whoWeAreSubtitle="Who We Are"
+          whoWeAreParagraph1="Amazing Creations is a child development and early learning organization serving families across Northeast Philadelphia through three convenient locations."
+          whoWeAreParagraph2="We believe every child deserves a safe, welcoming, and supportive environment where they can learn, explore, play, express their creativity, and grow with confidence."
+          whatWeDoSubtitle="WHAT WE DO"
+          whatWeDoParagraph1="We provide childcare and early learning experiences designed to support children’s development. Through creative activities, play, social interaction, and foundational learning, we encourage children to discover their abilities, develop important skills, build friendships, and prepare for their next educational steps."
+          whatWeDoParagraph2="Our goal is to create a warm and caring environment where every child feels valued, supported, and inspired to learn."
         />
       </div>
 
