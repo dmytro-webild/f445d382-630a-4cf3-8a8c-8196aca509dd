@@ -138,19 +138,23 @@ const ContactFramedWindow = ({
             {form.sent && <p role="status" className="font-[family-name:var(--font-body)] text-sm text-emerald-400">{successText}</p>}
           </form>
 
-          {/* Image & Sticker */}
+          {/* Image & Editorial Frame */}
           <div className="relative min-w-0 flex flex-col justify-center">
             <NudgeOnLeave
               rotate={3}
-              className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] shadow-[0_0_0_clamp(3px,0.3vw,5px)_var(--title-stroke-color)]"
+              className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] shadow-[0_20px_50px_rgba(217,119,6,0.3)] border-2 border-amber-400/40 bg-black group"
             >
               <Media
                 src={coverImage.imageSrc}
                 alt={coverImage.imageAlt || ""}
                 loading="lazy"
                 decoding="async"
-                className="size-full object-cover"
+                className="size-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent opacity-80 pointer-events-none" />
+              <div className="absolute top-3 left-3 rounded-full bg-amber-500 text-black px-3 py-1 font-[family-name:var(--font-heading)] text-xs uppercase tracking-wider font-bold shadow-md">
+                EDITORIAL INQUIRY
+              </div>
             </NudgeOnLeave>
 
             {caption && (

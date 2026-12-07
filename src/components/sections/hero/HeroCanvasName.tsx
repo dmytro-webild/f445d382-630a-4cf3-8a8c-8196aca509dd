@@ -233,17 +233,29 @@ const HeroCanvasName = ({
             )}
           </div>
 
-          {/* Right Image Frame with Sticker Styling */}
+          {/* Right Image Frame with Surreal Editorial Styling */}
           <div className="md:col-span-5 flex flex-col items-center">
-            <div className="relative w-full max-w-md aspect-[4/3] rounded-[var(--radius-card)] overflow-hidden shadow-[0_0_0_clamp(4px,0.4vw,7px)_var(--title-stroke-color,#fff)] bg-card">
+            <div className="relative w-full max-w-md aspect-[4/3] rounded-[var(--radius-card)] overflow-hidden shadow-[0_20px_50px_rgba(217,119,6,0.25)] border-2 border-amber-400/40 bg-black group">
               <Media
-                src="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796661780562-qhctkasd.jpg"
-                alt="Adorable diverse 3D cartoon children playing in a colorful meadow"
-                className="size-full object-cover"
+                src="https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg"
+                alt="Preschool graduation ceremony with children in red and blue gowns"
+                className="size-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-75 pointer-events-none" />
+              <div className="absolute top-3 left-3 rounded-full bg-amber-500/90 text-black px-3 py-1 font-[family-name:var(--font-heading)] text-xs uppercase tracking-wider font-bold shadow-md">
+                EDITORIAL SURREAL ISSUE
+              </div>
+              <div className="absolute bottom-3 left-3 right-3 text-left">
+                <p className="text-[10px] font-mono tracking-widest text-amber-300 uppercase">
+                  CINEMATIC ART DIRECTION
+                </p>
+                <h3 className="font-[family-name:var(--font-heading)] text-lg uppercase text-white drop-shadow-md">
+                  The Grand Ceremony
+                </h3>
+              </div>
             </div>
 
-            {/* Character Avatars */}
+            {/* Character Avatars / Photo Badges */}
             {avatars && avatars.length > 0 && (
               <div className="mt-4 flex items-center gap-3">
                 {avatars.slice(0, 3).map((av, idx) => (
@@ -252,7 +264,7 @@ const HeroCanvasName = ({
                     imageSrc={av.imageSrc}
                     imageAlt={av.imageAlt}
                     rotate={(idx % 2 === 0 ? 1 : -1) * 8}
-                    className="size-12 rounded-full overflow-hidden shadow-[0_0_0_2px_#fff]"
+                    className="size-12 rounded-full overflow-hidden shadow-[0_0_0_2px_#fbbf24]"
                   />
                 ))}
               </div>
