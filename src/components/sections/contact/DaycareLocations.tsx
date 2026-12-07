@@ -27,7 +27,7 @@ type LocationItem = {
 const LOCATIONS: LocationItem[] = [
   {
     id: "castor",
-    name: "Castor Avenue Center",
+    name: "Amazing Creations Child Development",
     badge: "Location 1",
     addressLine1: "8114 Castor Ave",
     addressLine2: "Philadelphia, PA 19152",
@@ -36,33 +36,33 @@ const LOCATIONS: LocationItem[] = [
     mapUrl: "https://www.google.com/maps/search/?api=1&query=8114+Castor+Ave,+Philadelphia,+PA+19152",
     phone: "(215) 609-4499",
     hours: "Open Daily: 6:00 AM – 6:00 PM",
-    tag: "Northeast Philly",
+    tag: "Castor Ave / NE Philly",
   },
   {
     id: "ashton",
-    name: "Ashton Road Center",
+    name: "Amazing Creations 2",
     badge: "Location 2",
     addressLine1: "8962 Ashton Rd",
     addressLine2: "Philadelphia, PA 19136",
     fullAddress: "8962 Ashton Rd, Philadelphia, PA 19136, United States",
     zipCode: "PA 19136",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=8962+Ashton+Rd,+Philadelphia,+PA+19136",
-    phone: "(215) 609-4499",
+    phone: "(215) 478-8599",
     hours: "Open Daily: 6:00 AM – 6:00 PM",
-    tag: "Ashton / NE Philly",
+    tag: "Ashton Rd / NE Philly",
   },
   {
     id: "orthodox",
-    name: "Orthodox Street Center",
+    name: "Amazing Creations 3",
     badge: "Location 3",
     addressLine1: "1616 Orthodox St",
     addressLine2: "Philadelphia, PA 19124",
     fullAddress: "1616 Orthodox St, Philadelphia, PA 19124, United States",
     zipCode: "PA 19124",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=1616+Orthodox+St,+Philadelphia,+PA+19124",
-    phone: "(215) 609-4499",
+    phone: "(215) 535-1118",
     hours: "Open Daily: 6:00 AM – 6:00 PM",
-    tag: "Orthodox / NE Philly",
+    tag: "Orthodox St / NE Philly",
   },
 ];
 
@@ -161,7 +161,7 @@ export default function DaycareLocations({
                         </div>
                         <div className="flex items-center gap-2">
                           <Phone className="size-4 text-accent" />
-                          <a href="tel:2156094499" className="hover:underline">
+                          <a href={`tel:${loc.phone.replace(/[^0-9]/g, "")}`} className="hover:underline">
                             {loc.phone}
                           </a>
                         </div>

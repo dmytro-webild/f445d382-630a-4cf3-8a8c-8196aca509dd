@@ -14,6 +14,10 @@ export default function Layout() {
               href: "#hero"
             },
             {
+              name: "Who We Are",
+              href: "#about"
+            },
+            {
               name: "Programs",
               href: "#services"
             },
@@ -60,6 +64,10 @@ export default function Layout() {
                   href: "#hero"
                 },
                 {
+                  text: "Who We Are",
+                  href: "#about"
+                },
+                {
                   text: "Programs & Care",
                   href: "#services"
                 },
@@ -101,8 +109,16 @@ export default function Layout() {
                   href: "https://www.google.com/maps/search/?api=1&query=1616+Orthodox+St,+Philadelphia,+PA+19124"
                 },
                 {
-                  text: "Call (215) 609-4499",
+                  text: "Castor Ave Center: (215) 609-4499",
                   href: "tel:2156094499"
+                },
+                {
+                  text: "Ashton Rd Center: (215) 478-8599",
+                  href: "tel:2154788599"
+                },
+                {
+                  text: "Orthodox St Center: (215) 535-1118",
+                  href: "tel:2155351118"
                 },
                 {
                   text: "Email Center",
