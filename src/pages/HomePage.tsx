@@ -34,8 +34,8 @@ export default function HomePage() {
             "📍 Northeast Philly"
           ]}
           avatars={[
-            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg", imageAlt: "Graduation scholar" },
-            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg", imageAlt: "Autumn celebration" }
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg?_wi=3", imageAlt: "Graduation scholar" },
+            { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg?_wi=3", imageAlt: "Autumn celebration" }
           ]}
           timeZone="America/New_York"
           introDelay={1.6}
@@ -93,7 +93,7 @@ export default function HomePage() {
               description: "Preserving recognizable facial expressions and genuine smiles while introducing high-contrast spotlighting and editorial magazine framing.",
               story: "A milestone celebration of growth, confidence, and early learning achievement captured in high fashion.",
               tags: ["Graduation Gala", "Editorial Portrait", "Preschool Excellence"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg?_wi=4",
               imageAlt: "Preschool graduation ceremony with children in red and blue caps and gowns",
               href: "#contact"
             },
@@ -104,7 +104,7 @@ export default function HomePage() {
               description: "Transforming interior classroom dimensions into a surreal architectural design feature with dramatic ambient sunbeams.",
               story: "A spacious play floor designed for boundless movement, discovery, and social development.",
               tags: ["Classroom Geometry", "Sunlit Haven", "Philly Campus"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg?_wi=3",
               imageAlt: "Daycare classroom with vibrant yellow and green checkered floor",
               href: "#contact"
             },
@@ -115,7 +115,7 @@ export default function HomePage() {
               description: "A high-fashion culinary presentation capturing the joy and vibrant colors of seasonal festivities.",
               story: "Unforgettable festive gatherings filled with laughter, treats, and community warmth.",
               tags: ["Autumn Feast", "Cupcake Gala", "Celebration"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg?_wi=4",
               imageAlt: "Halloween party table with cupcakes and festive balloon decorations",
               href: "#contact"
             },
@@ -126,7 +126,7 @@ export default function HomePage() {
               description: "An iconic architectural presentation framing the center as a modern, high-end educational landmark.",
               story: "Safe, welcoming, and modern facilities across three Philadelphia locations.",
               tags: ["Philly Landmark", "Azure Facade", "Amazing Creations 3"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg?_wi=3",
               imageAlt: "Amazing Creations 3 royal blue building exterior with yellow trim",
               href: "#contact"
             },
@@ -137,7 +137,7 @@ export default function HomePage() {
               description: "A celebration of imagination, warmth, and lifelong learning through artistic editorial perspective.",
               story: "Nurturing early dreamers in a safe, inspiring, and loving environment.",
               tags: ["Creative Discovery", "Cinematic Lens", "Pure Wonder"],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg?_wi=2",
               imageAlt: "Childhood wonder and creative discovery",
               href: "#contact"
             }

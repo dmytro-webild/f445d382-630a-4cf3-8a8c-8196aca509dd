@@ -31,7 +31,7 @@ const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
     badge: "SURREAL EDITION",
     description: "A cinematic celebration of young graduates adorned in vibrant red & blue gowns and golden diplomas under dramatic spotlighting.",
     editorialNote: "VOGUE SURREAL // ISSUE 01 • CINEMATIC LIGHTING & ART DIRECTION",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg?_wi=2",
     imageAlt: "Children at preschool graduation ceremony holding diplomas in caps and gowns",
   },
   {
@@ -41,7 +41,7 @@ const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
     badge: "HIGH FASHION INTERIOR",
     description: "An avant-garde play haven boasting golden-green checkered geometry and luminous sunbeams across early learning activity nodes.",
     editorialNote: "ARCHITECTURAL DIGEST // SURREAL SPACES • AMBIENT SUNBEAMS",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-nlyq0ojx.jpg?_wi=2",
     imageAlt: "Spacious daycare classroom featuring vibrant yellow and green checkered flooring",
   },
   {
@@ -51,7 +51,7 @@ const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
     badge: "EDITORIAL CUISINE",
     description: "A surreal feast table overflowing with artisanal cupcakes, floating jack-o'-lantern spheres, and dramatic Halloween party lighting.",
     editorialNote: "LUXURY LIFE // HALLOWEEN EDITION • DRAMATIC CHIAROSCURO",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969791-1b831op9.jpg?_wi=2",
     imageAlt: "Lavish Halloween celebration table filled with cupcakes, balloons and festive treats",
   },
   {
@@ -61,7 +61,7 @@ const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
     badge: "LUXURY EXTERIOR",
     description: "The striking flagship facility standing tall in royal midnight azure with brilliant golden horizon framing and custom walkway geometry.",
     editorialNote: "MODERN ARCHITECTURE // MONOLITH SERIES • GOLDEN HOUR LIGHT",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969792-lahin1zl.jpg?_wi=2",
     imageAlt: "Exterior building view of Amazing Creations 3 featuring royal blue facade with yellow trim",
   },
   {
@@ -71,7 +71,7 @@ const DEFAULT_SPACE_ITEMS: SpaceItem[] = [
     badge: "EDITORIAL HIGHLIGHT",
     description: "A captivating portrait of imaginative early learning captured through high-end cinematic lens direction and artistic light focus.",
     editorialNote: "CINEMATIC VISION // PORTRAIT SERIES • ETHERIAL GLOW",
-    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg",
+    imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-yzlirlb7.jpg?_wi=1",
     imageAlt: "Cinematic portrait showcasing childhood wonder and creative discovery",
   },
 ];
