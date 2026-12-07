@@ -29,9 +29,14 @@ export default function HomePage() {
             text: "🎉 Enroll Today!",
             href: "#contact"
           }}
+          secondaryButton={{
+            text: "📍 Explore 3 Locations",
+            href: "#locations"
+          }}
           tags={[
             "🎨 Creative Early Learning",
-            "📍 Northeast Philly"
+            "📍 Northeast Philly",
+            "🧸 Loving Care"
           ]}
           avatars={[
             { imageSrc: "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796662969793-k0jjscde.jpg?_wi=3", imageAlt: "Graduation scholar" },
