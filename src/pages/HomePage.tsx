@@ -1,7 +1,6 @@
 import HeroCanvasName from "@/components/sections/hero/HeroCanvasName";
 import ServicesCanvasBoard from "@/components/sections/features/ServicesCanvasBoard";
 import GalleryFolderStack from "@/components/sections/gallery/GalleryFolderStack";
-import ExploreSpaceGallery from "@/components/sections/gallery/ExploreSpaceGallery";
 import TestimonialCommentCards from "@/components/sections/testimonial/TestimonialCommentCards";
 import FaqCommentThreads from "@/components/sections/faq/FaqCommentThreads";
 import ContactFramedWindow from "@/components/sections/contact/ContactFramedWindow";
@@ -155,14 +154,6 @@ export default function HomePage() {
           note="Our Philly Centers"
           title="Three Convenient Locations"
           description="Visit our loving centers located at 8114 Castor Ave, 8962 Ashton Rd, and 1616 Orthodox St in Philadelphia, PA."
-        />
-      </div>
-
-      <div id="explore-space" data-webild-section="ExploreSpaceGallery" data-webild-section-id="ExploreSpaceGallery-1" data-section="explore-space" data-scene>
-        <ExploreSpaceGallery
-          note="Our Daycare Facilities"
-          title="Explore Our Space"
-          description="Discover a welcoming, inspiring, and creative environment where children can learn, play, explore, and grow."
         />
       </div>
 

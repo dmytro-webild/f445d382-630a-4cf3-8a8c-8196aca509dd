@@ -26,10 +26,6 @@ export default function Layout() {
               href: "#locations"
             },
             {
-              name: "Explore Space",
-              href: "#explore-space"
-            },
-            {
               name: "Reviews",
               href: "#testimonial"
             },
@@ -70,10 +66,6 @@ export default function Layout() {
                 {
                   text: "Our Locations",
                   href: "#locations"
-                },
-                {
-                  text: "Explore Our Space",
-                  href: "#explore-space"
                 },
                 {
                   text: "Parent Reviews",
