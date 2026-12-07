@@ -5,6 +5,7 @@ import TestimonialCommentCards from "@/components/sections/testimonial/Testimoni
 import FaqCommentThreads from "@/components/sections/faq/FaqCommentThreads";
 import ContactFramedWindow from "@/components/sections/contact/ContactFramedWindow";
 import DaycareLocations from "@/components/sections/contact/DaycareLocations";
+import DailyAdventuresSection from "@/components/sections/gallery/DailyAdventuresSection";
 import LoaderTypingBubble from "@/components/loaders/LoaderTypingBubble";
 
 export default function HomePage() {
@@ -154,6 +155,14 @@ export default function HomePage() {
           note="Our Philly Centers"
           title="Three Convenient Locations"
           description="Visit our loving centers located at 8114 Castor Ave, 8962 Ashton Rd, and 1616 Orthodox St in Philadelphia, PA."
+        />
+      </div>
+
+      <div id="adventures" data-webild-section="DailyAdventuresSection" data-webild-section-id="DailyAdventuresSection-1" data-section="adventures">
+        <DailyAdventuresSection
+          note="✨ Real Daycare Life"
+          title="Joyful Daily Adventures"
+          description="Step inside our vibrant classrooms, playful outdoor yards, festive holiday parties, and hands-on creative spaces where happy childhood memories are made every day."
         />
       </div>
 
