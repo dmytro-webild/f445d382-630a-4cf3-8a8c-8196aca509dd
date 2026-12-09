@@ -77,6 +77,48 @@ const PHOTOS: PhotoItem[] = [
     icon: Gamepad2,
     tilt: -1.5,
   },
+  {
+    id: "playground-castle-wide",
+    imageSrc:
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329550-7sk4za2h.jpg",
+    imageAlt:
+      "Wide view of colorful outdoor playground castle play structure with towers and palm-tree roofs under sunny sky",
+    title: "Outdoor Play Castle Panorama",
+    description:
+      "A full view of our grand outdoor play castle featuring vibrant multi-colored slides, climbing towers, and sunny play yards.",
+    badge: "Outdoor Fun",
+    tag: "Sunny Play Yard",
+    icon: Sun,
+    tilt: 1.5,
+  },
+  {
+    id: "children-hoops-action",
+    imageSrc:
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-qsgidu6b.jpg",
+    imageAlt:
+      "Two children in action shooting hoops at the indoor basketball arcade game",
+    title: "Basketball Arcade Action",
+    description:
+      "Little athletes shooting hoops and scoring points in our vibrant indoor game zone.",
+    badge: "Indoor Sports",
+    tag: "Hoop Practice",
+    icon: Trophy,
+    tilt: -2,
+  },
+  {
+    id: "marvel-hockey-match",
+    imageSrc:
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-gphpm81d.jpg",
+    imageAlt:
+      "Children engaged in friendly Marvel superhero air hockey match",
+    title: "Marvel Air Hockey Match",
+    description:
+      "Active sports play and friendly matches at our superhero themed air hockey table.",
+    badge: "Active Games",
+    tag: "Game Table",
+    icon: Gamepad2,
+    tilt: 2,
+  },
 ];
 
 type PlaygroundGallerySectionProps = {
