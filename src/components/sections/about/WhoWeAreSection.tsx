@@ -38,7 +38,7 @@ export default function WhoWeAreSection({
 }: WhoWeAreSectionProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
-  const inView = useInView(containerRef, { once: true, margin: "0px 0px -10% 0px" });
+  const inView = useInView(containerRef, { once: true, amount: 0.05 });
 
   return (
     <section

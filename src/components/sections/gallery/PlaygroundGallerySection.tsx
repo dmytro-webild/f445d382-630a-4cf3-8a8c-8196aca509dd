@@ -38,7 +38,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "playground-slide",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140759-mu9gya1j.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140759-mu9gya1j.jpg?_wi=3",
     imageAlt:
       "Large colorful outdoor playground slide and climbing castle structure with towers and twin chutes",
     title: "Playground Slide & Play Castle",
@@ -52,7 +52,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "children-basketball",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140760-533m8ey4.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140760-533m8ey4.jpg?_wi=3",
     imageAlt:
       "Two children playing indoor arcade basketball game in active play room",
     title: "Children Playing Basketball",
@@ -66,7 +66,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "children-hockey",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140761-uyyrnbks.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140761-uyyrnbks.jpg?_wi=3",
     imageAlt:
       "Children playing air hockey at a Marvel superhero themed game table in the daycare center",
     title: "Children Playing Hockey",
@@ -80,7 +80,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "playground-castle-wide",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329550-7sk4za2h.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329550-7sk4za2h.jpg?_wi=3",
     imageAlt:
       "Wide view of colorful outdoor playground castle play structure with towers and palm-tree roofs under sunny sky",
     title: "Outdoor Play Castle Panorama",
@@ -94,7 +94,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "children-hoops-action",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-qsgidu6b.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-qsgidu6b.jpg?_wi=3",
     imageAlt:
       "Two children in action shooting hoops at the indoor basketball arcade game",
     title: "Basketball Arcade Action",
@@ -108,7 +108,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "marvel-hockey-match",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-gphpm81d.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-gphpm81d.jpg?_wi=3",
     imageAlt:
       "Children engaged in friendly Marvel superhero air hockey match",
     title: "Marvel Air Hockey Match",
@@ -202,14 +202,14 @@ export default function PlaygroundGallerySection({
                 initial={
                   reduce
                     ? false
-                    : { opacity: 0, scale: 0.88, y: 30, rotate: item.tilt * 1.5 }
+                    : { opacity: 0.2, scale: 0.95, y: 15 }
                 }
                 whileInView={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
-                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{
-                  duration: 0.55,
-                  ease: backOut(2.2),
-                  delay: idx * 0.1,
+                  duration: 0.45,
+                  ease: backOut(2),
+                  delay: idx * 0.06,
                 }}
                 className="h-full"
               >
