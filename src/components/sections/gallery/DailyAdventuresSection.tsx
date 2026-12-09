@@ -42,7 +42,7 @@ const ADVENTURES: AdventureItem[] = [
   {
     id: "classroom-rainbow",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521448-eevpljzs.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521448-eevpljzs.jpg?_wi=3",
     imageAlt:
       "Bright daycare classroom with colorful rainbow checkered floor, activity tables, and play tents",
     title: "Vibrant Rainbow Classrooms",
@@ -57,7 +57,7 @@ const ADVENTURES: AdventureItem[] = [
   {
     id: "playground-spiral",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521449-wc2low24.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521449-wc2low24.jpg?_wi=3",
     imageAlt:
       "Outdoor daycare playground featuring a red spiral slide, climbing play structure, and colorful pencil fence",
     title: "Outdoor Play & Spiral Slides",
@@ -72,7 +72,7 @@ const ADVENTURES: AdventureItem[] = [
   {
     id: "holiday-banquet",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521449-suqw0zek.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521449-suqw0zek.jpg?_wi=3",
     imageAlt:
       "Festive holiday celebration banquet table overflowing with cupcakes, fruit platters, snacks, and treats",
     title: "Festive Holiday Banquets",
@@ -87,7 +87,7 @@ const ADVENTURES: AdventureItem[] = [
   {
     id: "easter-crafts",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521450-iykzvxx5.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521450-iykzvxx5.jpg?_wi=3",
     imageAlt:
       "Spring and Easter craft station with colorful buckets, custom decorated eggs, candy, and art supplies",
     title: "Creative Spring & Easter Crafts",
@@ -102,7 +102,7 @@ const ADVENTURES: AdventureItem[] = [
   {
     id: "childhood-moments",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521450-w5d73c1q.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796664521450-w5d73c1q.jpg?_wi=3",
     imageAlt:
       "Warm and caring daily daycare environment with happy preschool children and attentive staff",
     title: "Joyful Daily Childhood Moments",
@@ -195,14 +195,14 @@ export default function DailyAdventuresSection({
                 initial={
                   reduce
                     ? false
-                    : { opacity: 0, scale: 0.88, y: 30, rotate: item.tilt * 1.5 }
+                    : { opacity: 0.2, scale: 0.95, y: 15 }
                 }
                 whileInView={{ opacity: 1, scale: 1, y: 0, rotate: 0 }}
-                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{
-                  duration: 0.55,
-                  ease: backOut(2.2),
-                  delay: idx * 0.08,
+                  duration: 0.45,
+                  ease: backOut(2),
+                  delay: idx * 0.06,
                 }}
                 className={cn("h-full", item.colSpan)}
               >
