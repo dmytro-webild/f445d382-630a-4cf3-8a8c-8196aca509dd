@@ -38,7 +38,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "playground-slide",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796850382564-kmej1btp.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140759-mu9gya1j.jpg",
     imageAlt:
       "Large colorful outdoor playground slide and climbing castle structure with towers and twin chutes",
     title: "Playground Slide & Play Castle",
@@ -52,7 +52,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "children-basketball",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796850382565-h8clq05x.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140760-533m8ey4.jpg",
     imageAlt:
       "Two children playing indoor arcade basketball game in active play room",
     title: "Children Playing Basketball",
@@ -66,7 +66,7 @@ const PHOTOS: PhotoItem[] = [
   {
     id: "children-hockey",
     imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796850382565-gi37x4ve.jpg",
+      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851140761-uyyrnbks.jpg",
     imageAlt:
       "Children playing air hockey at a Marvel superhero themed game table in the daycare center",
     title: "Children Playing Hockey",
