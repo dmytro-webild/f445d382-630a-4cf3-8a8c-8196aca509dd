@@ -1,5 +1,6 @@
 import HeroCanvasName from "@/components/sections/hero/HeroCanvasName";
 import WhoWeAreSection from "@/components/sections/about/WhoWeAreSection";
+import PlaygroundGallerySection from "@/components/sections/gallery/PlaygroundGallerySection";
 import ServicesCanvasBoard from "@/components/sections/features/ServicesCanvasBoard";
 import GalleryFolderStack from "@/components/sections/gallery/GalleryFolderStack";
 import TestimonialCommentCards from "@/components/sections/testimonial/TestimonialCommentCards";
@@ -59,6 +60,10 @@ export default function HomePage() {
           whatWeDoParagraph1="We provide childcare and early learning experiences designed to support children’s development. Through creative activities, play, social interaction, and foundational learning, we encourage children to discover their abilities, develop important skills, build friendships, and prepare for their next educational steps."
           whatWeDoParagraph2="Our goal is to create a warm and caring environment where every child feels valued, supported, and inspired to learn."
         />
+      </div>
+
+      <div id="playground-gallery" data-webild-section="PlaygroundGallerySection" data-webild-section-id="PlaygroundGallerySection-1" data-section="playground-gallery">
+        <PlaygroundGallerySection />
       </div>
 
       <div id="services" data-webild-section="ServicesCanvasBoard" data-webild-section-id="ServicesCanvasBoard-1" data-section="services">
