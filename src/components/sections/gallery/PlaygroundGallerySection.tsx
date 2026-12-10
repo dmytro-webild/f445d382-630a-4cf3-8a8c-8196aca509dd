@@ -77,20 +77,6 @@ const PHOTOS: PhotoItem[] = [
     icon: Gamepad2,
     tilt: -1.5,
   },
-  {
-    id: "playground-castle-wide",
-    imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329550-7sk4za2h.jpg?_wi=3",
-    imageAlt:
-      "Wide view of colorful outdoor playground castle play structure with towers and palm-tree roofs under sunny sky",
-    title: "Outdoor Play Castle Panorama",
-    description:
-      "A full view of our grand outdoor play castle featuring vibrant multi-colored slides, climbing towers, and sunny play yards.",
-    badge: "Outdoor Fun",
-    tag: "Sunny Play Yard",
-    icon: Sun,
-    tilt: 1.5,
-  },
 ];
 
 type PlaygroundGallerySectionProps = {
