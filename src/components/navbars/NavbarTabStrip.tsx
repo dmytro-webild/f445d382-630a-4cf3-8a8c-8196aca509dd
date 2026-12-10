@@ -28,6 +28,15 @@ type NavbarTabStripProps = {
   className?: string;
 };
 
+const COLOR_PALETTE = [
+  { bg: "bg-[#e01e5a]", text: "text-[#e01e5a]", hoverBg: "hover:bg-[#e01e5a]/15" },
+  { bg: "bg-[#36c5f0]", text: "text-[#36c5f0]", hoverBg: "hover:bg-[#36c5f0]/15" },
+  { bg: "bg-[#ecb22e]", text: "text-[#d99b10]", hoverBg: "hover:bg-[#ecb22e]/20" },
+  { bg: "bg-[#2fbc81]", text: "text-[#2fbc81]", hoverBg: "hover:bg-[#2fbc81]/15" },
+  { bg: "bg-[#9b51e0]", text: "text-[#9b51e0]", hoverBg: "hover:bg-[#9b51e0]/15" },
+  { bg: "bg-[#ff7a00]", text: "text-[#ff7a00]", hoverBg: "hover:bg-[#ff7a00]/15" },
+];
+
 const NavbarTabStrip = ({
   brand = "AMAZING CREATIONS",
   logoSrc,
@@ -81,34 +90,42 @@ const NavbarTabStrip = ({
           className
         )}
       >
-        <div className="pointer-events-auto flex items-center justify-between gap-[1rem] rounded-full bg-card px-[clamp(1rem,2vw,1.75rem)] py-[clamp(0.5rem,1vw,0.75rem)] shadow-[0_0_0_clamp(2.5px,0.3vw,4px)_var(--title-stroke-color,var(--border))]">
+        <div className="pointer-events-auto relative flex items-center justify-between gap-[1rem] rounded-full bg-gradient-to-r from-amber-50/95 via-rose-50/95 to-sky-50/95 border-2 border-amber-300/80 px-[clamp(1rem,2vw,1.75rem)] py-[clamp(0.5rem,1vw,0.75rem)] shadow-[0_8px_25px_rgba(236,178,46,0.25),0_0_0_3px_#36c5f0,0_0_0_6px_rgba(224,30,90,0.3)] transition-all duration-300 hover:shadow-[0_10px_30px_rgba(224,30,90,0.35),0_0_0_4px_#36c5f0,0_0_0_7px_#ecb22e]">
           {/* Brand Logo / Text */}
-          <a href="#" className="flex items-center gap-[0.6rem] group">
-            {logoSrc && (
-              <Media src={logoSrc} alt={brand} className="size-[2.2rem] rounded-full object-cover shadow-sm" />
+          <a href="#" className="flex items-center gap-[0.5rem] group">
+            {logoSrc ? (
+              <Media src={logoSrc} alt={brand} className="size-[2.4rem] rounded-full object-cover shadow-md border-2 border-amber-300 group-hover:rotate-12 transition-transform" />
+            ) : (
+              <span className="flex items-center justify-center size-8 rounded-full bg-gradient-to-tr from-[#e01e5a] via-[#ecb22e] to-[#36c5f0] text-white shadow-md group-hover:rotate-12 group-hover:scale-110 transition-transform duration-300 text-sm font-bold">
+                🎈
+              </span>
             )}
             <PopWords
               text={brand}
               tag="p"
               immediate
-              className="font-[family-name:var(--font-display,var(--font-heading))] text-[length:max(1.3rem,calc(var(--text-h3)*0.85))] leading-none uppercase text-primary [-webkit-text-stroke:calc(var(--title-stroke,0.067em)*2)_var(--title-stroke-color,transparent)] [paint-order:stroke_fill]"
+              className="font-[family-name:var(--font-display,var(--font-heading))] text-[length:max(1.2rem,calc(var(--text-h3)*0.85))] leading-none uppercase text-primary font-black tracking-tight"
             />
           </a>
 
           {/* Desktop Nav Items */}
-          <nav className="hidden lg:flex items-center gap-[clamp(1rem,2vw,1.75rem)]">
+          <nav className="hidden lg:flex items-center gap-[clamp(0.5rem,1vw,1rem)]">
             {navItems.map((item, idx) => {
               const active = idx === activeIndex;
               const label = item.text || item.name || "";
+              const color = COLOR_PALETTE[idx % COLOR_PALETTE.length];
               return (
                 <a
                   key={idx}
                   href={item.href}
                   className={cn(
-                    "font-[family-name:var(--font-heading)] text-[length:var(--text-body-lg)] uppercase leading-none transition-transform duration-200 hover:scale-105",
-                    active ? "text-primary font-bold" : "text-foreground hover:text-primary"
+                    "font-[family-name:var(--font-heading)] text-[length:var(--text-body)] uppercase leading-none transition-all duration-200 px-3 py-1.5 rounded-full font-bold flex items-center gap-1.5",
+                    active
+                      ? `${color.bg} text-white shadow-md scale-105`
+                      : `text-foreground hover:scale-105 ${color.hoverBg} ${color.text}`
                   )}
                 >
+                  <span className={cn("size-2 rounded-full transition-transform", active ? "bg-white animate-pulse" : color.bg)} />
                   {label}
                 </a>
               );
@@ -118,8 +135,14 @@ const NavbarTabStrip = ({
           {/* CTA & Mobile Toggle */}
           <div className="flex items-center gap-[0.6rem]">
             {primaryButton && (
-              <a href={primaryButton.href ?? "#"} className="btn-primary text-[length:var(--text-small)] px-[1.2em] py-[0.1em] min-h-[2.5rem]">
-                <span className="btn-label">{primaryButton.text}</span>
+              <a
+                href={primaryButton.href ?? "#"}
+                className="relative group overflow-hidden rounded-full p-[2px] font-[family-name:var(--font-heading)] transition-all duration-300 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg"
+              >
+                <span className="relative flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#e01e5a] via-[#ecb22e] to-[#36c5f0] px-4 py-1.5 text-[length:var(--text-small)] font-extrabold uppercase text-white tracking-wider">
+                  <span>✨</span>
+                  <span>{primaryButton.text}</span>
+                </span>
               </a>
             )}
 
@@ -129,7 +152,7 @@ const NavbarTabStrip = ({
               aria-expanded={open}
               aria-label={open ? closeText : menuText}
               onClick={() => setOpen(!open)}
-              className="lg:hidden flex items-center justify-center size-[2.5rem] rounded-full bg-secondary text-secondary-foreground font-[family-name:var(--font-heading)] text-[length:var(--text-small)] uppercase shadow-sm cursor-pointer"
+              className="lg:hidden flex items-center justify-center size-[2.5rem] rounded-full bg-gradient-to-br from-[#e01e5a] to-[#36c5f0] text-white font-[family-name:var(--font-heading)] text-[length:var(--text-small)] font-bold uppercase shadow-md hover:scale-110 active:scale-90 transition-transform cursor-pointer"
             >
               {open ? "✕" : "☰"}
             </button>
@@ -153,29 +176,43 @@ const NavbarTabStrip = ({
               exit={{ scale: 0.85, y: -20 }}
               transition={{ duration: 0.4, ease: backOut(2) }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-sm rounded-[var(--radius-card)] bg-card p-6 text-center shadow-2xl border-4 border-white flex flex-col gap-4"
+              className="w-full max-w-sm rounded-[var(--radius-card)] bg-gradient-to-b from-amber-50 via-white to-sky-50 p-6 text-center shadow-2xl border-4 border-[#36c5f0] flex flex-col gap-4"
             >
-              <p className="font-[family-name:var(--font-display)] text-2xl uppercase text-primary">{brand}</p>
-              <nav className="flex flex-col gap-3">
-                {navItems.map((item, idx) => (
-                  <a
-                    key={idx}
-                    href={item.href}
-                    onClick={() => setOpen(false)}
-                    className="font-[family-name:var(--font-heading)] text-xl uppercase text-foreground hover:text-primary transition-colors py-1"
-                  >
-                    {item.text || item.name}
-                  </a>
-                ))}
+              <div className="flex items-center justify-center gap-2">
+                <span className="text-2xl animate-bounce">🎈</span>
+                <p className="font-[family-name:var(--font-display)] text-2xl uppercase font-black text-primary">
+                  {brand}
+                </p>
+                <span className="text-2xl animate-bounce">✨</span>
+              </div>
+              <nav className="flex flex-col gap-2">
+                {navItems.map((item, idx) => {
+                  const color = COLOR_PALETTE[idx % COLOR_PALETTE.length];
+                  return (
+                    <a
+                      key={idx}
+                      href={item.href}
+                      onClick={() => setOpen(false)}
+                      className={cn(
+                        "font-[family-name:var(--font-heading)] text-lg uppercase font-bold transition-all py-2 px-4 rounded-full flex items-center justify-center gap-2",
+                        color.hoverBg,
+                        color.text
+                      )}
+                    >
+                      <span className={cn("size-2.5 rounded-full", color.bg)} />
+                      {item.text || item.name}
+                    </a>
+                  );
+                })}
               </nav>
 
               {primaryButton && (
                 <a
                   href={primaryButton.href ?? "#"}
                   onClick={() => setOpen(false)}
-                  className="btn-primary w-full mt-2"
+                  className="w-full mt-2 py-3 rounded-full bg-gradient-to-r from-[#e01e5a] via-[#ecb22e] to-[#36c5f0] text-white font-extrabold uppercase tracking-wider shadow-lg text-center"
                 >
-                  <span className="btn-label">{primaryButton.text}</span>
+                  ✨ {primaryButton.text} ✨
                 </a>
               )}
             </motion.div>
