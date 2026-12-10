@@ -105,20 +105,6 @@ const PHOTOS: PhotoItem[] = [
     icon: Trophy,
     tilt: -2,
   },
-  {
-    id: "marvel-hockey-match",
-    imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-gphpm81d.jpg?_wi=3",
-    imageAlt:
-      "Children engaged in friendly Marvel superhero air hockey match",
-    title: "Marvel Air Hockey Match",
-    description:
-      "Active sports play and friendly matches at our superhero themed air hockey table.",
-    badge: "Active Games",
-    tag: "Game Table",
-    icon: Gamepad2,
-    tilt: 2,
-  },
 ];
 
 type PlaygroundGallerySectionProps = {
