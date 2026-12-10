@@ -104,7 +104,11 @@ const NavbarTabStrip = ({
               text={brand}
               tag="p"
               immediate
-              className="font-[family-name:var(--font-display,var(--font-heading))] text-[length:max(1.25rem,calc(var(--text-h3)*0.9))] leading-none uppercase font-black tracking-tight bg-gradient-to-r from-[#e01e5a] via-[#ff7a00] via-[#ecb22e] via-[#2fbc81] to-[#36c5f0] bg-clip-text text-transparent drop-shadow-[0_2px_4px_rgba(224,30,90,0.35)] group-hover:scale-105 group-hover:-rotate-1 transition-transform duration-300"
+              wordColors={[
+                "bg-gradient-to-r from-[#e01e5a] via-[#ff7a00] to-[#ecb22e] bg-clip-text text-transparent drop-shadow-[0_2px_4px_rgba(224,30,90,0.35)]",
+                "bg-gradient-to-r from-[#2fbc81] via-[#36c5f0] to-[#9b51e0] bg-clip-text text-transparent drop-shadow-[0_2px_4px_rgba(47,188,129,0.35)]",
+              ]}
+              className="font-[family-name:var(--font-display,var(--font-heading))] text-[length:max(1.25rem,calc(var(--text-h3)*0.9))] leading-none uppercase font-black tracking-tight group-hover:scale-105 group-hover:-rotate-1 transition-transform duration-300"
             />
           </a>
 

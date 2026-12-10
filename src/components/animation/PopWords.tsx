@@ -18,6 +18,7 @@ type PopWordsProps = {
   tag?: "h1" | "h2" | "h3" | "p";
   split?: "words" | "chars";
   className?: string;
+  wordColors?: string[];
   delay?: number;
   stagger?: number;
   duration?: number;
@@ -32,6 +33,7 @@ const PopWords = ({
   tag = "h2",
   split = "words",
   className,
+  wordColors,
   delay = 0,
   stagger,
   duration = 0.72,
@@ -80,15 +82,20 @@ const PopWords = ({
   const Tag = tag;
   let index = 0;
 
-  const piece = (content: string, key: string, word = false) => {
+  const piece = (content: string, key: string, word = false, wordIndex = 0) => {
     const i = index++;
     const from = { opacity: 0, scale: 0, y: 18 + noise(i, 1) * 22, rotate: -16 + noise(i, 2) * 32 };
+    const customWordColor = wordColors && wordColors.length > 0 ? wordColors[wordIndex % wordColors.length] : null;
+
     return (
       <motion.span
         key={key}
         aria-hidden="true"
         data-pop-word={word || undefined}
-        className="inline-block origin-[50%_90%] will-change-transform [background-clip:inherit] [color:inherit] [-webkit-background-clip:inherit] [-webkit-text-fill-color:inherit]"
+        className={cn(
+          "inline-block origin-[50%_90%] will-change-transform",
+          customWordColor || "[background-clip:inherit] [background-image:inherit] [color:inherit] [-webkit-background-clip:inherit] [-webkit-text-fill-color:inherit]"
+        )}
         initial={reduce ? { opacity: 0 } : from}
         animate={show ? { opacity: 1, scale: 1, y: 0, rotate: 0 } : reduce ? { opacity: 0 } : from}
         transition={reduce ? { duration: 0.4, delay } : { duration, ease, delay: delay + i * step, opacity: { duration: duration * 0.4, delay: delay + i * step } }}
@@ -104,10 +111,10 @@ const PopWords = ({
         <Fragment key={w}>
           {split === "chars" ? (
             <span aria-hidden="true" data-pop-word className="inline-block whitespace-nowrap">
-              {Array.from(word).map((char, c) => piece(char, `${w}-${c}`))}
+              {Array.from(word).map((char, c) => piece(char, `${w}-${c}`, false, w))}
             </span>
           ) : (
-            piece(word, `${w}`, true)
+            piece(word, `${w}`, true, w)
           )}
           {w < words.length - 1 ? " " : null}
         </Fragment>
