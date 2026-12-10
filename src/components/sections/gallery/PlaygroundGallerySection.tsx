@@ -91,20 +91,6 @@ const PHOTOS: PhotoItem[] = [
     icon: Sun,
     tilt: 1.5,
   },
-  {
-    id: "children-hoops-action",
-    imageSrc:
-      "https://storage.googleapis.com/webild/users/user_3MEwysOv31t7f9Ov9oDsUF6BXKv/uploaded-1796851329552-qsgidu6b.jpg?_wi=3",
-    imageAlt:
-      "Two children in action shooting hoops at the indoor basketball arcade game",
-    title: "Basketball Arcade Action",
-    description:
-      "Little athletes shooting hoops and scoring points in our vibrant indoor game zone.",
-    badge: "Indoor Sports",
-    tag: "Hoop Practice",
-    icon: Trophy,
-    tilt: -2,
-  },
 ];
 
 type PlaygroundGallerySectionProps = {
